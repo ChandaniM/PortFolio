@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Medical Report Explainer | Chandani Mourya</title>
+  <meta name="description" content="Upload a lab report and get every test explained in plain words, with a trusted source for each one." />
+  <link rel="canonical" href="https://chandanimourya.netlify.app/projects/medical-report-explainer.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:url" content="https://chandanimourya.netlify.app/projects/medical-report-explainer.html" />
+  <meta property="og:title" content="Medical Report Explainer | Chandani Mourya" />
+  <meta property="og:description" content="Upload a lab report and get every test explained in plain words, with a trusted source for each one." />
+  <meta property="og:image" content="https://chandanimourya.netlify.app/media/demos/medical-report-explainer.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" type="image/png" sizes="32x32" href="../favicon-32x32.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="../apple-touch-icon.png" />
+  <script>
+    // Same saved theme as the homepage, applied before paint so there is no flash.
+    try { document.documentElement.setAttribute("data-theme", localStorage.getItem("pf-theme") || "dark"); } catch (e) {}
+  </script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../CSS/project-page.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="pp-top">
+    <div class="pp-top-in">
+      <a class="pp-back" href="../index.html#r-projects"><svg class="pj-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 18l-6-6 6-6"/></svg>All projects</a>
+      <a class="pp-name" href="../index.html">Chandani Mourya</a>
+      <button class="pp-theme" type="button" id="themeToggle" aria-label="Switch to light theme"><svg class="pj-ic pj-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><svg class="pj-ic pj-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></svg></button>
+    </div>
+  </header>
+
+  <main id="main" class="pp">
+    <section class="pp-hero">
+      <div class="pp-meta"><span class="pj-badge pj-badge--mine">My project</span></div>
+      <h1>Medical Report Explainer</h1>
+      <p class="pp-lead">Upload a lab report and get every test explained in plain words, with a trusted source for each one.</p>
+      <div class="pp-actions">
+          <a class="pp-btn pp-btn--primary" href="#demo">Watch the demo</a>
+          <a class="pp-btn" href="https://github.com/ChandaniM/MedicalReportExplainer" target="_blank" rel="noopener noreferrer">View source code <svg class="pj-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg><span class="sr-only"> (opens in a new tab)</span></a>
+      </div>
+    </section>
+
+    <figure class="pp-media" id="demo">
+        <video class="pp-video" controls muted loop playsinline preload="metadata"
+          poster="../media/demos/medical-report-explainer.jpg" aria-label="Demo: a sample lab report is uploaded, read and explained test by test, with sources">
+          <source src="../media/demos/medical-report-explainer.mp4" type="video/mp4" />
+        </video>
+        <figcaption>Demo: a sample lab report is uploaded, read and explained test by test, with sources. No sound.</figcaption>
+      </figure>
+
+    <section class="pp-section" aria-labelledby="glance-h">
+      <h2 id="glance-h">At a glance</h2>
+      <div class="pp-glance">
+        <div><h3>The problem</h3><p>Lab reports are full of numbers, short forms and ranges that most people can't read, and searching online often gives scary or wrong answers.</p></div>
+        <div><h3>What I built</h3><p>A website that reads your report, says which results are high, low or normal, and explains each test in simple language, using only a trusted medical library.</p></div>
+        <div><h3>My role</h3><p>I designed it, wrote all the code, and set up how it runs.</p></div>
+      </div>
+    </section>
+
+    <section class="pp-section" aria-labelledby="how-h">
+      <h2 id="how-h">How it works</h2>
+      <ol class="pp-steps">
+        <li>You upload a photo or PDF of your lab report.</li>
+        <li>The app reads every test and shows it to you, so you can fix anything it misread.</li>
+        <li>Simple rules, not AI guesses, decide whether each result is high, low or normal.</li>
+        <li>The AI explains each test using only passages from MedlinePlus, a trusted public medical library, and shows the source.</li>
+        <li>You can ask follow-up questions about your own report.</li>
+      </ol>
+    </section>
+
+    <section class="pp-section" aria-labelledby="feat-h">
+      <h2 id="feat-h">What it does well</h2>
+      <ul class="pp-features">
+        <li>Never diagnoses and never suggests medicines. If a sentence tries to, it is removed automatically.</li>
+        <li>Dangerous results get an &quot;Urgent&quot; banner asking you to contact a doctor today.</li>
+        <li>Sensitive results, such as HIV or pregnancy tests, are never sent to the AI.</li>
+        <li>Your name, phone number and doctor are removed before anything reaches the AI.</li>
+        <li>Understands Indian report names like Hb, SGPT and TLC.</li>
+      </ul>
+    </section>
+
+    <section class="pp-section" aria-labelledby="stack-h">
+      <h2 id="stack-h">Built with</h2>
+      <ul class="pp-stack">
+        <li><strong>React</strong><span>Builds the pages you click and read</span></li>
+        <li><strong>TypeScript</strong><span>Catches mistakes in the code before the site runs</span></li>
+        <li><strong>Express</strong><span>The server that receives reports and sends back answers</span></li>
+        <li><strong>Google Gemini</strong><span>The AI that reads the report and writes the explanations</span></li>
+        <li><strong>Qdrant</strong><span>A searchable library of trusted medical articles</span></li>
+        <li><strong>Ollama</strong><span>Turns those articles into a form the search can understand, on my own machine</span></li>
+        <li><strong>Docker</strong><span>Starts the whole system with one command</span></li>
+      </ul>
+    </section>
+
+    <section class="pp-section">
+      <details class="pp-dev">
+        <summary><span>For developers</span><span class="pp-dev-hint">Full stack and how it's built</span></summary>
+        <div class="pp-dev-body">
+          <h3>Full stack</h3>
+          <ul class="pj-tags pj-tags--lg"><li>React</li><li>TypeScript</li><li>Express 5</li><li>Google Gemini</li><li>RAG</li><li>Qdrant</li><li>Ollama</li><li>LocalStack (S3)</li><li>Docker Compose</li></ul>
+          <h3>Engineering highlights</h3>
+          <ul class="pp-list">
+            <li>Retrieval-augmented generation over the public-domain MedlinePlus lab-test library, embedded with Ollama and stored in Qdrant.</li>
+            <li>High/low/normal is decided by a tested rules engine that parses ranges like <code>12 - 15 g/dL</code>, <code>&lt; 200</code> and <code>&gt; 40</code>, never by the model.</li>
+            <li>Every library passage gets an id; the model must cite them, and code verifies the citations afterwards. No trusted source means no explanation.</li>
+            <li>Test names are matched by name first, then by meaning, which fixed a real mix-up between Hb and Haptoglobin.</li>
+            <li>Per-user private reports, bcrypt passwords, httpOnly cookie sessions, and uploads checked by file signature.</li>
+            <li>The whole system, including the vector database and embedding model, starts with one <code>docker compose up</code>.</li>
+          </ul>
+        </div>
+      </details>
+    </section>
+
+    <nav class="pp-pager" aria-label="More projects">
+      <a href="software-factory.html"><span>Previous project</span>Software Factory</a>
+      <a href="mourya-hospitality-catering.html"><span>Next project</span>Mourya Hospitality Catering</a>
+    </nav>
+
+    <section class="pp-cta">
+      <h2>Want something like this built?</h2>
+      <p>I build websites, online stores and web apps for businesses and teams.</p>
+      <a class="pp-btn pp-btn--primary" href="../index.html#r-contact">Get in touch</a>
+    </section>
+  </main>
+
+  <footer class="pp-foot">© <span id="year">2026</span> Chandani Mourya</footer>
+  <script src="project-page.js" defer></script>
+</body>
+</html>

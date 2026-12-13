@@ -550,8 +550,22 @@ in React and modern frontend tooling.\`</span><span class="pun">);</span>
 
 <span class="str">## Personal Projects</span>
 
+<span class="kw">Medical Report Explainer</span> — React + TypeScript + Express 5 + Gemini + RAG (Qdrant, Ollama) + Docker
+<span class="cmt">Explains lab reports in plain language, written only from the MedlinePlus medical library with a source for every test. High/low status is decided by code, citations are checked by code, and code blocks diagnoses, medicine advice and sending sensitive results to the AI.</span>
+
 <span class="kw">Organization Management &amp; RBAC Platform</span> — React 19 + TypeScript + Node.js + Express + MongoDB + Redis
 <span class="cmt">Built a multi-tenant platform with secure role-based access, employee operations, dashboards, collaboration workflows, announcement tracking, job management, and Kanban task boards. Included JWT authentication, tenant isolation, request deduplication, rate limiting, and responsive UI states.</span>
+
+<span class="kw">BudgetWise</span> — React + TypeScript + Express + Prisma + Claude API <span class="cmt">(built by me)</span>
+<span class="cmt">Full-stack budget planner: accounts and transfers, rollover budgets, goals, recurring entries, forecasts, statement import, and an AI chat that answers only from the user's own records through database tool-calls.</span>
+
+<span class="str">## Built by My AI Software Factory</span>
+
+<span class="kw">Finance Tracker</span> — Python + Django 5.2 + PostgreSQL + Docker <span class="cmt">(built by my AI factory)</span>
+<span class="cmt">Personal finance tracker taken from brief to tested release by seven AI agents, with my approval at every gate: statement import with preview, SIP and stock P/L, traceable dashboard figures, about 880 tests and a full decision and incident trail.</span>
+
+<span class="kw">Software Factory</span> — Claude Code + AI agents <span class="cmt">(improving)</span>
+<span class="cmt">The system behind it: a CEO session and seven specialist agents with approval gates and strict honesty rules. Now making it faster.</span>
 
 <span class="cmt">Portfolio highlights:</span>
 - <span class="kw">Full-stack</span> feature delivery across product and internal admin experiences
@@ -1240,6 +1254,8 @@ Phone: ${phoneDisplay}
 INQUIRY DETAILS
 ──────────────────────────────
 Intent: ${v.intentLabel}
+Budget: ${v.budget || "Not specified"}
+Timeline: ${v.timeline || "Not specified"}
 
 Message:
 ${messageDisplay}
@@ -1366,6 +1382,16 @@ function validateContactFormFields(form) {
   return true;
 }
 
+const PROJECT_INTENTS = ["Freelance Project", "contract"];
+function isProjectIntent() {
+  const sel = document.getElementById("cf-intent");
+  return !!sel && PROJECT_INTENTS.includes(sel.value);
+}
+function syncProjectFields() {
+  const box = document.getElementById("cf-project-fields");
+  if (box) box.hidden = !isProjectIntent();
+}
+
 function setupContactForm() {
   const form = document.getElementById("r-contact-form");
   if (!form) return;
@@ -1380,6 +1406,18 @@ function setupContactForm() {
   });
   document.getElementById("cf-intent")?.addEventListener("change", (ev) => {
     ev.target.setCustomValidity("");
+    syncProjectFields();
+  });
+
+  // "Get a free quote" style links pre-select the matching intent
+  document.querySelectorAll("[data-preselect-intent]").forEach((link) => {
+    link.addEventListener("click", () => {
+      const sel = document.getElementById("cf-intent");
+      if (!sel) return;
+      sel.value = link.dataset.preselectIntent;
+      sel.setCustomValidity("");
+      syncProjectFields();
+    });
   });
   document.getElementById("cf-phone")?.addEventListener("input", (ev) => {
     ev.target.setCustomValidity("");
@@ -1396,6 +1434,8 @@ function setupContactForm() {
       phone: document.getElementById("cf-phone")?.value?.trim() || "",
       intentLabel,
       message: document.getElementById("cf-message")?.value?.trim() || "",
+      budget: isProjectIntent() ? document.getElementById("cf-budget")?.value || "" : "",
+      timeline: isProjectIntent() ? document.getElementById("cf-timeline")?.value || "" : "",
     };
 
     if (!formValues.name || !formValues.email || !intentLabel) {
@@ -1438,6 +1478,8 @@ function setupContactForm() {
           user_email: formValues.email,
           phone: formValues.phone || "Not Provided",
           intent: formValues.intentLabel,
+          budget: formValues.budget || "Not specified",
+          timeline: formValues.timeline || "Not specified",
         },
         { publicKey: EMAILJS_PUBLIC_KEY },
       );
@@ -1447,6 +1489,7 @@ function setupContactForm() {
         "Thanks — your inquiry was delivered. I'll get back to you soon.",
       );
       form.reset();
+      syncProjectFields();
     } catch (err) {
       const detail =
         err?.text ||
@@ -1525,4 +1568,28 @@ function setupContactForm() {
       ),
     120,
   );
+})();
+
+// ══════════════════════════════════════
+//  PROJECT FILTERS
+//  "All / Client work / My projects / Built by my AI team". Without JavaScript every card shows.
+// ══════════════════════════════════════
+(function initProjectFilters() {
+  const buttons = document.querySelectorAll(".pj-filter");
+  const items = document.querySelectorAll(".pj-item");
+  const empty = document.getElementById("pjEmpty");
+  if (!buttons.length) return;
+  buttons.forEach((button) => {
+    button.addEventListener("click", () => {
+      const filter = button.dataset.filter;
+      buttons.forEach((b) => b.setAttribute("aria-pressed", String(b === button)));
+      let shown = 0;
+      items.forEach((item) => {
+        const match = filter === "all" || item.dataset.category === filter;
+        item.hidden = !match;
+        if (match) shown++;
+      });
+      if (empty) empty.hidden = shown > 0;
+    });
+  });
 })();

@@ -7,9 +7,16 @@
     <meta name="description" content="Chandani Mourya is a Mumbai-based software engineer specializing in frontend development with Angular and React, with experience in performance, enterprise applications, and full-stack projects."
     />
     <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://chandanimourya.netlify.app/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://chandanimourya.netlify.app/" />
+    <meta property="og:title" content="Chandani Mourya | Frontend Developer &amp; Website Builder" />
+    <meta property="og:description" content="Software engineer with 4+ years of Angular &amp; React experience. I build fast, mobile-friendly websites, online stores and web apps for businesses." />
+    <meta property="og:image" content="https://chandanimourya.netlify.app/illustration/my_profile_.png" />
+    <meta name="twitter:card" content="summary_large_image" />
     <meta
       name="keywords"
-      content="Chandani Mourya, software engineer, frontend developer, Angular developer, React developer, Mumbai"
+      content="Chandani Mourya, software engineer, frontend developer, Angular developer, React developer, freelance web developer, website developer Mumbai, e-commerce website"
     />
     <link
     rel="apple-touch-icon"
@@ -88,6 +95,7 @@
       <!-- MOBILE NAV -->
       <div class="r-mobile-nav" id="rMobileNav">
         <a href="#r-about" onclick="closeMobNav()">About</a>
+        <a href="#r-services" onclick="closeMobNav()">Services</a>
         <a href="#r-projects" onclick="closeMobNav()">Projects</a>
         <a href="#r-experience" onclick="closeMobNav()">Experience</a>
         <a href="#r-skills" onclick="closeMobNav()">Skills</a>
@@ -102,6 +110,7 @@
         <!-- <div class="r-logo">Dev<span>.</span>Portfolio</div> -->
         <ul class="r-nav-links">
             <li><a href="#r-about">About</a></li>
+            <li><a href="#r-services">Services</a></li>
             <li><a href="#r-projects">Projects</a></li>
             <li><a href="#r-experience">Experience</a></li>
             <li><a href="#r-skills">Skills</a></li>
@@ -216,7 +225,7 @@
 
         <!-- PROFILE CARD (Image 1 style) -->
         <div class="r-hero-right">
-          <img src="./illustration/my_profile_.png" alt="" style="width: 100%; height: 100%; object-fit: cover;">
+          <img src="./illustration/my_profile_.png" alt="Illustration of Chandani Mourya working on a laptop" style="width: 100%; height: 100%; object-fit: cover;">
           <!-- <div class="r-profile-card">
             <div class="r-avatar">
             </div>
@@ -345,164 +354,256 @@
         </div>
       </section>
 
+      <!-- SERVICES (for clients) -->
+      <section class="r-section" id="r-services">
+        <div class="r-sec-hdr reveal">
+          <span class="r-sec-num">02</span>
+          <h2 class="r-sec-title">Services</h2>
+          <div class="r-sec-line"></div>
+        </div>
+        <p class="r-svc-intro reveal">
+          Need a website or web app for your business? I design and build fast,
+          mobile-friendly sites that are easy for your customers to use, and I
+          keep you involved at every step, from the first demo to launch day
+          and beyond.
+        </p>
+
+        <div class="r-svc-grid reveal">
+          <article class="r-svc-card">
+            <div class="r-svc-ico" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+            </div>
+            <h3 class="r-svc-title">Business &amp; Portfolio Websites</h3>
+            <p class="r-svc-for">For shops, clinics, studios, consultants and personal brands.</p>
+            <ul class="r-svc-list">
+              <li>Custom design that matches your brand</li>
+              <li>Works on mobile, tablet and desktop</li>
+              <li>Contact forms, WhatsApp &amp; Google Maps</li>
+              <li>Basic SEO so customers can find you</li>
+            </ul>
+          </article>
+          <article class="r-svc-card">
+            <div class="r-svc-ico" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.7 13.4a2 2 0 0 0 2 1.6h9.7a2 2 0 0 0 2-1.6L23 6H6"/></svg>
+            </div>
+            <h3 class="r-svc-title">E-commerce &amp; Online Stores</h3>
+            <p class="r-svc-for">For businesses ready to sell online.</p>
+            <ul class="r-svc-list">
+              <li>Product catalogue, search &amp; filters</li>
+              <li>Cart, wishlist and checkout flow</li>
+              <li>Admin panel to manage products &amp; stock</li>
+              <li>Live example: <a href="https://upharthegiftshop.netlify.app/" target="_blank" rel="noopener noreferrer">Uphar Gift Shop ↗</a></li>
+            </ul>
+          </article>
+          <article class="r-svc-card">
+            <div class="r-svc-ico" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="9" rx="1"/><rect x="14" y="3" width="7" height="5" rx="1"/><rect x="14" y="12" width="7" height="9" rx="1"/><rect x="3" y="16" width="7" height="5" rx="1"/></svg>
+            </div>
+            <h3 class="r-svc-title">Web Apps &amp; Dashboards</h3>
+            <p class="r-svc-for">For teams that need an internal tool or customer portal.</p>
+            <ul class="r-svc-list">
+              <li>Logins with roles &amp; permissions</li>
+              <li>Dashboards, reports and charts</li>
+              <li>Integrations with your existing tools</li>
+              <li>Built on Angular, React &amp; Node.js</li>
+            </ul>
+          </article>
+          <article class="r-svc-card">
+            <div class="r-svc-ico" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.8-3.8a6 6 0 0 1-7.9 7.9l-6.9 6.9a2.1 2.1 0 0 1-3-3l6.9-6.9a6 6 0 0 1 7.9-7.9z"/></svg>
+            </div>
+            <h3 class="r-svc-title">Redesign, Speed-up &amp; Support</h3>
+            <p class="r-svc-for">For existing sites that feel slow, old or broken.</p>
+            <ul class="r-svc-list">
+              <li>Modern redesign of an outdated site</li>
+              <li>Faster loading &amp; better mobile experience</li>
+              <li>Bug fixes and new features</li>
+              <li>Ongoing maintenance, part-time or monthly</li>
+            </ul>
+          </article>
+        </div>
+
+        <h3 class="r-svc-subhead reveal">How we'll work together</h3>
+        <ol class="r-process reveal">
+          <li class="r-process-step">
+            <span class="r-process-num">01</span>
+            <span class="r-process-title">Free discovery call</span>
+            <span class="r-process-desc">You tell me about your business, goals and budget. I ask questions until the scope is clear.</span>
+          </li>
+          <li class="r-process-step">
+            <span class="r-process-num">02</span>
+            <span class="r-process-title">Written quote &amp; plan</span>
+            <span class="r-process-desc">You get a clear scope, timeline and price in writing before any work starts.</span>
+          </li>
+          <li class="r-process-step">
+            <span class="r-process-num">03</span>
+            <span class="r-process-title">Demo first</span>
+            <span class="r-process-desc">I share a working demo or design preview so you can see the direction early.</span>
+          </li>
+          <li class="r-process-step">
+            <span class="r-process-num">04</span>
+            <span class="r-process-title">Build with regular updates</span>
+            <span class="r-process-desc">I build step by step and share progress you can click through and give feedback on.</span>
+          </li>
+          <li class="r-process-step">
+            <span class="r-process-num">05</span>
+            <span class="r-process-title">Launch &amp; support</span>
+            <span class="r-process-desc">I set up your domain and hosting, go live, and stay available for fixes and updates.</span>
+          </li>
+        </ol>
+
+        <div class="r-trust reveal">
+          <div class="r-trust-item">
+            <span class="r-trust-big">4+ yrs</span>
+            <span class="r-trust-txt">professional software engineering on enterprise products</span>
+          </div>
+          <div class="r-trust-item">
+            <span class="r-trust-big">You own it</span>
+            <span class="r-trust-txt">code, domain and hosting accounts stay in your name</span>
+          </div>
+          <div class="r-trust-item">
+            <span class="r-trust-big">No surprises</span>
+            <span class="r-trust-txt">fixed scope and price agreed in writing up front</span>
+          </div>
+          <div class="r-trust-item">
+            <span class="r-trust-big">Flexible</span>
+            <span class="r-trust-txt">one-time project, part-time, or monthly retainer</span>
+          </div>
+        </div>
+
+        <div class="r-svc-cta reveal">
+          <div>
+            <div class="r-svc-cta-title">Have a project in mind?</div>
+            <div class="r-svc-cta-sub">Share your idea and I'll reply with next steps and a free quote.</div>
+          </div>
+          <a href="#r-contact" class="r-btn-primary" data-preselect-intent="Freelance Project">Get a free quote →</a>
+        </div>
+      </section>
+
       <!-- PROJECTS -->
       <section class="r-section alt" id="r-projects">
         <div class="r-sec-hdr reveal">
-          <span class="r-sec-num">02</span>
+          <span class="r-sec-num">03</span>
           <h2 class="r-sec-title">Projects</h2>
           <div class="r-sec-line"></div>
         </div>
-        <div class="r-project-group">
-          <h3 class="r-project-group-title">Freelance &amp; Client Projects</h3>
-        <div class="r-project-grid">
-        <article class="r-project-card r-project-card-featured reveal" data-project-number="01">
-          <div class="r-project-top">
-            <div>
-                <div class="r-project-kicker">
-                  <span>React</span><span>TypeScript</span><span>Supabase</span><span>Cloudinary</span>
-                </div>
-              <h3 class="r-project-title">Uphar Gift Shop</h3>
-            </div>
-              <span class="r-project-status">↗ Live Demo</span>
-          </div>
-          <p class="r-project-desc">
-              A modern gifting storefront for curated products, with a responsive
-              premium shopping experience.
-            </p>
-            <details class="r-project-details" data-auto-project-details>
-              <summary>View detailed description</summary>
-              <p>
-                Developed browsing by category and occasion, product search and
-                filtering, cart and wishlist flows, checkout, inventory-aware
-                handling, and shareable product selections. Built the admin panel
-                for homepage content, categories, products, and sales-ledger
-                (khata-style) tracking.
-              </p>
-            </details>
-            <div class="r-project-actions">
-              <a href="https://upharthegiftshop.netlify.app/" target="_blank" rel="noopener noreferrer">View Live↗</a>
-              <a href="https://github.com/upharthegitshop/catalogue" target="_blank" rel="noopener noreferrer">View source ↗</a>
-          </div>
-        </article>
-        <article class="r-project-card reveal reveal-delay-2" data-project-number="02">
-          <div class="r-project-top">
-            <div>
-              <div class="r-project-kicker">
-                <span>React</span><span>TypeScript</span><span>Vite</span><span>Multi-brand UI</span><span>Sanity CMS</span>
-              </div>
-              <h3 class="r-project-title">Luxury Events &amp; Weddings Portal</h3>
-            </div>
-            <span class="r-project-status">Demo</span>
-          </div>
-          <p class="r-project-desc">
-            A multi-vertical luxury events platform bringing weddings, live events,
-            and venue design together under one portal.
-          </p>
-          <p class="r-project-extra-text">
-            Created a cinematic landing experience with an animated hero and
-            three-panel entry point into themed sub-brand experiences. The
-            dedicated wedding microsite included its own visual identity,
-            portfolio, destinations, and client stories. This was delivered as
-            a freelance demo pitch; the engagement did not proceed due to
-            budget alignment.
-          </p>
-          <div class="r-project-actions">
-            <a href="https://github.com/ChandaniM/ypd_react_demo" target="_blank" rel="noopener noreferrer">View source ↗</a>
-          </div>
-        </article>
-        <!-- <article class="r-project-card reveal reveal-delay-1" data-project-number="03">
-          <div class="r-project-top">
-            <div>
-              <div class="r-project-kicker">
-                <span>React</span><span>TypeScript</span><span>Demo</span>
-              </div>
-              <h3 class="r-project-title">Event &amp; Venue Management Platform</h3>
-            </div>
-            <span class="r-project-status">Concept</span>
-          </div>
-          <p class="r-project-desc">
-            A business platform for managing and presenting event offerings, live
-            spaces, and venue information.
-          </p>
-          <details class="r-project-details" data-auto-project-details>
-            <summary>View detailed description</summary>
-            <p>
-              Combined an internal content-management experience with a
-              customer-facing website for exploring events, spaces, and services,
-              using a shared platform structure for both operational and public
-              experiences.
-            </p>
-          </details>
-          <div class="r-project-actions">
-            <a href="https://github.com/ChandaniM/ypd_react_demo" target="_blank" rel="noopener noreferrer">View source ↗</a>
-          </div>
-        </article> -->
+        <!-- PROJECTS:START (generated by tools/build-projects.mjs; edit tools/projects-data.mjs instead) -->
+        <p class="pj-intro reveal">
+          Real work for clients, products I built myself, and apps built by my own AI team.
+          Choose a project to see the full story.
+        </p>
+        <div class="pj-filters reveal" role="group" aria-label="Show projects">
+          <button type="button" class="pj-filter" data-filter="all" aria-pressed="true">All</button>
+          <button type="button" class="pj-filter" data-filter="client" aria-pressed="false">Client work</button>
+          <button type="button" class="pj-filter" data-filter="mine" aria-pressed="false">My projects</button>
+          <button type="button" class="pj-filter" data-filter="ai" aria-pressed="false">Built by my AI team</button>
         </div>
-        </div>
-        <div class="r-project-group r-project-group-personal">
-          <h3 class="r-project-group-title">Personal Projects</h3>
-          <article class="r-project-card r-project-card-featured reveal" data-project-number="01">
-            <div class="r-project-top">
-              <div>
-                <div class="r-project-kicker">
-                  <span>React 19</span><span>TypeScript</span><span>Node.js</span><span>Express</span><span>MongoDB</span><span>Redis</span>
-                </div>
-                <h3 class="r-project-title">Organization Management &amp; RBAC Platform</h3>
-              </div>
-              <span class="r-project-status">Personal</span>
-            </div>
-            <p class="r-project-desc">
-              A full-stack, multi-tenant organization management platform with
-              secure role-based access, employee operations, dashboards,
-              collaboration workflows, and organization-wide communication.
-            </p>
-            <details class="r-project-details" data-auto-project-details>
-              <summary>View detailed description</summary>
-              <div class="r-project-detail-content">
-                <p>
-                  Built tenant-isolated experiences for system administrators,
-                  organization administrators, and employees with JWT
-                  authentication and backend-enforced authorization.
-                </p>
-                <h4>Platform capabilities</h4>
-                <ul>
-                  <li>Organization and tenant management with organization settings.</li>
-                  <li>Employee directory, profiles, reporting managers, and visual organization hierarchy.</li>
-                  <li>Organization and system administrator dashboards with user and tenant statistics.</li>
-                  <li>Roles, permissions, announcements, notifications, invitations, and audit logs.</li>
-                  <li>Document and resource management with role-based isolation and S3-compatible storage.</li>
-                  <li>Job portal management, project management, and Kanban task boards with comments, assignments, and activity tracking.</li>
-                </ul>
-                <h4>Technical highlights</h4>
-                <ul>
-                  <li>Centralized Axios authentication, request cancellation, debounced search, and duplicate-safe inputs.</li>
-                  <li>Lazy-loaded routes, route preloading, response caching, Redis-backed queues, rate limiting, and request deduplication.</li>
-                  <li>Responsive Material UI layouts with loading, error, empty, and unauthorized states.</li>
-                  <li>Drag-and-drop workflows using <code>@dnd-kit</code>, charts with Chart.js, and organization trees with <code>react-organizational-chart</code>.</li>
-                </ul>
-                <p class="r-project-stack">
-                  <strong>Stack:</strong> React 19, TypeScript, Vite, Material UI,
-                  Tailwind CSS, React Router, Axios, Node.js, Express.js,
-                  MongoDB, Mongoose, JWT, bcrypt, Redis, Bull, LocalStack,
-                  AWS SDK, Resend, Docker, and Docker Compose.
-                </p>
-              </div>
-            </details>
-          </article>
-          <!-- <div class="r-project-placeholder reveal">
-            <span class="r-project-placeholder-mark">+</span>
-            <div>
-              <h3>More personal projects coming soon</h3>
-              <p>Independent experiments and products will be added here.</p>
-            </div>
-          </div> -->
-        </div>
+        <ul class="pj-grid" id="pjGrid">
+          <li class="pj-item" data-category="mine">
+            <a class="pj-card" href="projects/medical-report-explainer.html">
+              <span class="pj-card-media"><img src="media/demos/medical-report-explainer.jpg" alt="" width="1280" height="800" loading="lazy" decoding="async" /><span class="pj-play" aria-hidden="true">Demo</span></span>
+              <span class="pj-card-body">
+                <span class="pj-card-meta"><span class="pj-badge pj-badge--mine">My project</span></span>
+                <span class="pj-card-title">Medical Report Explainer</span>
+                <span class="pj-card-text">Explains lab reports in plain words, with trusted medical sources.</span>
+                <span class="pj-tags"><span>AI</span><span>React</span><span>Node.js</span></span>
+                <span class="pj-more">View project <svg class="pj-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+              </span>
+            </a>
+          </li>
+          <li class="pj-item" data-category="client">
+            <a class="pj-card" href="projects/mourya-hospitality-catering.html">
+              <span class="pj-card-media"><img src="media/demos/catering.jpg" alt="" width="1280" height="800" loading="lazy" decoding="async" /><span class="pj-play" aria-hidden="true">Demo</span></span>
+              <span class="pj-card-body">
+                <span class="pj-card-meta"><span class="pj-badge pj-badge--client">Client</span><span class="pj-status pj-status--live"><span class="pj-dot" aria-hidden="true"></span>Live</span></span>
+                <span class="pj-card-title">Mourya Hospitality Catering</span>
+                <span class="pj-card-text">Live website for a Mumbai caterer: menus, photos and event booking.</span>
+                <span class="pj-tags"><span>Angular</span><span>Sanity CMS</span><span>Express</span></span>
+                <span class="pj-more">View project <svg class="pj-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+              </span>
+            </a>
+          </li>
+          <li class="pj-item" data-category="client">
+            <a class="pj-card" href="projects/uphar-gift-shop.html">
+              <span class="pj-card-media"><span class="pj-tile" aria-hidden="true">UG</span></span>
+              <span class="pj-card-body">
+                <span class="pj-card-meta"><span class="pj-badge pj-badge--client">Client</span></span>
+                <span class="pj-card-title">Uphar Gift Shop</span>
+                <span class="pj-card-text">Online gift store with an admin panel the owner uses daily.</span>
+                <span class="pj-tags"><span>React</span><span>TypeScript</span><span>E-commerce</span></span>
+                <span class="pj-more">View project <svg class="pj-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+              </span>
+            </a>
+          </li>
+          <li class="pj-item" data-category="client">
+            <a class="pj-card" href="projects/luxury-events-portal.html">
+              <span class="pj-card-media"><span class="pj-tile" aria-hidden="true">LE</span></span>
+              <span class="pj-card-body">
+                <span class="pj-card-meta"><span class="pj-badge pj-badge--client">Client</span><span class="pj-status">Concept</span></span>
+                <span class="pj-card-title">Luxury Events and Weddings Portal</span>
+                <span class="pj-card-text">Concept site for a luxury events and weddings brand.</span>
+                <span class="pj-tags"><span>React</span><span>TypeScript</span><span>Sanity CMS</span></span>
+                <span class="pj-more">View project <svg class="pj-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+              </span>
+            </a>
+          </li>
+          <li class="pj-item" data-category="mine">
+            <a class="pj-card" href="projects/organization-management-rbac.html">
+              <span class="pj-card-media"><span class="pj-tile" aria-hidden="true">OM</span></span>
+              <span class="pj-card-body">
+                <span class="pj-card-meta"><span class="pj-badge pj-badge--mine">My project</span></span>
+                <span class="pj-card-title">Organization Management and RBAC Platform</span>
+                <span class="pj-card-text">Company workspace with secure, role-based access for every user.</span>
+                <span class="pj-tags"><span>React</span><span>Node.js</span><span>MongoDB</span></span>
+                <span class="pj-more">View project <svg class="pj-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+              </span>
+            </a>
+          </li>
+          <li class="pj-item" data-category="mine">
+            <a class="pj-card" href="projects/budgetwise.html">
+              <span class="pj-card-media"><img src="media/demos/budgetwise.jpg" alt="" width="1280" height="800" loading="lazy" decoding="async" /><span class="pj-play" aria-hidden="true">Demo</span></span>
+              <span class="pj-card-body">
+                <span class="pj-card-meta"><span class="pj-badge pj-badge--mine">My project</span></span>
+                <span class="pj-card-title">BudgetWise</span>
+                <span class="pj-card-text">Budget planner with an AI that answers from your own records.</span>
+                <span class="pj-tags"><span>AI</span><span>React</span><span>Node.js</span></span>
+                <span class="pj-more">View project <svg class="pj-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+              </span>
+            </a>
+          </li>
+          <li class="pj-item" data-category="ai">
+            <a class="pj-card" href="projects/finance-tracker.html">
+              <span class="pj-card-media"><img src="media/demos/finance-tracker.jpg" alt="" width="1280" height="800" loading="lazy" decoding="async" /><span class="pj-play" aria-hidden="true">Demo</span></span>
+              <span class="pj-card-body">
+                <span class="pj-card-meta"><span class="pj-badge pj-badge--ai">Built by my AI team</span></span>
+                <span class="pj-card-title">Finance Tracker</span>
+                <span class="pj-card-text">Salary, spending and investments in one place, built by my AI team.</span>
+                <span class="pj-tags"><span>AI agents</span><span>Python</span><span>Django</span></span>
+                <span class="pj-more">View project <svg class="pj-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+              </span>
+            </a>
+          </li>
+          <li class="pj-item" data-category="ai">
+            <a class="pj-card" href="projects/software-factory.html">
+              <span class="pj-card-media"><span class="pj-tile" aria-hidden="true">SF</span></span>
+              <span class="pj-card-body">
+                <span class="pj-card-meta"><span class="pj-badge pj-badge--ai">Built by my AI team</span><span class="pj-status">Improving</span></span>
+                <span class="pj-card-title">Software Factory</span>
+                <span class="pj-card-text">My AI development team: seven agents, with me approving each step.</span>
+                <span class="pj-tags"><span>AI agents</span><span>Claude Code</span><span>Workflow design</span></span>
+                <span class="pj-more">View project <svg class="pj-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+              </span>
+            </a>
+          </li>
+        </ul>
+        <p class="pj-empty" id="pjEmpty" hidden>No projects in this group yet.</p>
+        <!-- PROJECTS:END -->
       </section>
 
       <!-- EXPERIENCE -->
       <section class="r-section" id="r-experience">
         <div class="r-sec-hdr reveal">
-          <span class="r-sec-num">03</span>
+          <span class="r-sec-num">04</span>
           <h2 class="r-sec-title">Experience</h2>
           <div class="r-sec-line"></div>
         </div>
@@ -635,7 +736,7 @@
       <!-- SKILLS -->
       <section class="r-section alt" id="r-skills">
         <div class="r-sec-hdr reveal">
-          <span class="r-sec-num">04</span>
+          <span class="r-sec-num">05</span>
           <h2 class="r-sec-title">Skills &amp; Stack</h2>
           <div class="r-sec-line"></div>
         </div>
@@ -645,7 +746,7 @@
       <!-- ACHIEVEMENTS & CERTIFICATIONS -->
       <section class="r-section" id="r-achievements">
         <div class="r-sec-hdr reveal">
-          <span class="r-sec-num">05</span>
+          <span class="r-sec-num">06</span>
           <h2 class="r-sec-title">Achievements &amp; Certifications</h2>
           <div class="r-sec-line"></div>
         </div>
@@ -747,7 +848,7 @@
       </section> -->
       <section class="r-section alt" id="r-education">
         <div class="r-sec-hdr reveal">
-          <span class="r-sec-num">06</span>
+          <span class="r-sec-num">07</span>
           <h2 class="r-sec-title">Education</h2>
           <div class="r-sec-line"></div>
         </div>
@@ -893,7 +994,7 @@
         <div class="r-contact-inner">
           <div class="">
             <div class="r-sec-hdr reveal">
-              <span class="r-sec-num">07</span>
+              <span class="r-sec-num">08</span>
               <h2 class="r-sec-title">Contact</h2>
               <div class="r-sec-line"></div>
             </div>
@@ -901,9 +1002,10 @@
               Let's build<br />something <span>great.</span>
             </h3>
             <p class="r-contact-desc reveal">
-              Open to full-time opportunities, freelance projects, and collaborations.
-              For freelance work, share your goals and timeline; I'll clarify the
-              scope, shape a direction or demo, and build with you step by step.
+              Open to full-time roles, freelance projects, and part-time or
+              contract work. Planning a website? Tell me a little about your
+              business, budget and timeline, and I'll get back to you with
+              questions, a plan and a free quote. No commitment needed.
             </p>
             <div class="r-contact-links reveal">
               <a href="mailto:chandani.mourya.dev@gmail.com" class="r-contact-link"
@@ -951,7 +1053,7 @@
                   <circle cx="12" cy="12" r="10"/>
                   <path d="M12 6v6l4 2"/>
                 </svg>
-                Typically responds within 2–3 working days
+                Usually replies within 24 hours
               </p>
             </div>
             
@@ -1025,6 +1127,41 @@
             <span class="cf-err" id="err-intent"></span>
           </div>
       
+
+        <!-- Project details (shown for freelance / contract) -->
+        <div class="cf-project-fields" id="cf-project-fields" hidden>
+          <div class="cf-field">
+            <label class="cf-label" for="cf-budget">
+              Budget <span class="cf-optional">(optional)</span>
+            </label>
+            <div class="cf-select-wrap">
+              <select class="cf-input cf-select" id="cf-budget" name="budget">
+                <option value="" selected>Select a range</option>
+                <option>Under ₹25,000</option>
+                <option>₹25,000 – ₹50,000</option>
+                <option>₹50,000 – ₹1,00,000</option>
+                <option>Above ₹1,00,000</option>
+                <option>Not sure yet</option>
+              </select>
+              <svg class="cf-select-ico" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 9 6 6 6-6"/></svg>
+            </div>
+          </div>
+          <div class="cf-field">
+            <label class="cf-label" for="cf-timeline">
+              Timeline <span class="cf-optional">(optional)</span>
+            </label>
+            <div class="cf-select-wrap">
+              <select class="cf-input cf-select" id="cf-timeline" name="timeline">
+                <option value="" selected>When do you need it?</option>
+                <option>As soon as possible</option>
+                <option>Within 1 month</option>
+                <option>1 – 3 months</option>
+                <option>Flexible</option>
+              </select>
+              <svg class="cf-select-ico" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 9 6 6 6-6"/></svg>
+            </div>
+          </div>
+        </div>
 
         <!-- Row 3: Message -->
         <div class="cf-field">
