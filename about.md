@@ -1,0 +1,9 @@
+I’m a software engineer with 4 years and 2 months of experience, having worked mostly in frontend development. I’ve always loved sketching, and I think that’s what naturally drew me toward frontend development. I enjoy bringing ideas to life visually and seeing how they come together in a real interface.
+
+When it comes to frontend development, I’m flexible with the technology I work with. Whether it’s Angular, React, Svelte, or another frontend framework, I’m always open to learning and working with different tech stacks. When it comes to building great UIs, I enjoy exploring different technologies and figuring out what works best for the problem at hand.
+
+I have worked on responsiveness , designing , testing , performamnce , UX optimization, while consistently following industry best practices.
+want to explore more 
+
+not only frontend but also worked on backend to in node.js and express and not worked on database to much but also know the somepart of database it could be sequal or no sql but have some knoweldge of it 
+not just frontend backend. but also started workeing on devops a and belive me guys devops ios also amazing I started like it when i started thinking how application deploy and how this actaully working as a frontend loved perosn i never think how infra we create now application tracfic coome amd our severf goes down how imporantat is to kweep your sever up so that application who ever use never face down yep that why loved working for devops so that i can get more and more idea of all roles aparet from my professional journey, I have also worked as a freelancer where I have develop the websites or some applications for the user whoever want whatever their requirements so first gather their requirement understand and give them a demo of their application how it will look so there are multiple phases in that and then after the user gets agree, then only we start working on it and i shows them in pahse 
