@@ -35,14 +35,19 @@ function cardMedia(p) {
   return `<span class="pj-tile" aria-hidden="true">${esc(p.initials)}</span>`;
 }
 
+/** "Live" (green dot) when the project has a public website, otherwise its status, if any. */
+function statusChip(p) {
+  if (p.live) return `<span class="pj-status pj-status--live"><span class="pj-dot" aria-hidden="true"></span>Live</span>`;
+  return p.status ? `<span class="pj-status">${esc(p.status)}</span>` : "";
+}
+
 function card(p) {
   const cat = CATEGORIES[p.category];
-  const status = p.status ? `<span class="pj-status">${esc(p.status)}</span>` : "";
   return `          <li class="pj-item" data-category="${p.category}">
             <a class="pj-card" href="projects/${p.slug}.html">
               <span class="pj-card-media">${cardMedia(p)}${p.media ? '<span class="pj-play" aria-hidden="true">Demo</span>' : ""}</span>
               <span class="pj-card-body">
-                <span class="pj-card-meta"><span class="pj-badge pj-badge--${p.category}">${esc(cat.short)}</span>${status}</span>
+                <span class="pj-card-meta"><span class="pj-badge pj-badge--${p.category}">${esc(cat.short)}</span>${statusChip(p)}</span>
                 <span class="pj-card-title">${esc(p.title)}</span>
                 <span class="pj-card-text">${esc(p.card)}</span>
                 <span class="pj-tags">${p.tags.map((t) => `<span>${esc(t)}</span>`).join("")}</span>
@@ -88,9 +93,10 @@ function page(p, i) {
   const next = PROJECTS[(i + 1) % PROJECTS.length];
   const url = `${SITE}/projects/${p.slug}.html`;
   const image = p.media ? `${SITE}/media/demos/${p.media.poster}` : `${SITE}/illustration/my_profile_.png`;
-  const status = p.status ? `<span class="pj-status">${esc(p.status)}</span>` : "";
+  const status = statusChip(p);
   const buttons = [
-    p.media ? `<a class="pp-btn pp-btn--primary" href="#demo">Watch the demo</a>` : "",
+    p.live ? `<a class="pp-btn pp-btn--primary" href="${esc(p.live)}" target="_blank" rel="noopener noreferrer">Visit live site ${EXTERNAL}<span class="sr-only"> (opens in a new tab)</span></a>` : "",
+    p.media ? `<a class="pp-btn${p.live ? "" : " pp-btn--primary"}" href="#demo">Watch the demo</a>` : "",
     ...p.links.map((l) => `<a class="pp-btn" href="${esc(l.href)}" target="_blank" rel="noopener noreferrer">${esc(l.label)} ${EXTERNAL}<span class="sr-only"> (opens in a new tab)</span></a>`),
   ].filter(Boolean).join("\n          ");
 
@@ -162,11 +168,18 @@ ${p.features.map((f) => `        <li>${esc(f)}</li>`).join("\n")}
       </ul>
     </section>
 
+    <section class="pp-section" aria-labelledby="stack-h">
+      <h2 id="stack-h">Built with</h2>
+      <ul class="pp-stack">
+${p.stack.map(([name, what]) => `        <li><strong>${esc(name)}</strong><span>${esc(what)}</span></li>`).join("\n")}
+      </ul>
+    </section>
+
     <section class="pp-section">
       <details class="pp-dev">
-        <summary><span>For developers</span><span class="pp-dev-hint">Tech stack and how it's built</span></summary>
+        <summary><span>For developers</span><span class="pp-dev-hint">Full stack and how it's built</span></summary>
         <div class="pp-dev-body">
-          <h3>Tech stack</h3>
+          <h3>Full stack</h3>
           <ul class="pj-tags pj-tags--lg">${p.dev.stack.map((s) => `<li>${esc(s)}</li>`).join("")}</ul>
           <h3>Engineering highlights</h3>
           <ul class="pp-list">
