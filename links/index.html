@@ -1,85 +1,42 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="light">
 <head>
-	<meta charset="UTF-8">
-	<meta name="viewport" content="width=device-width, initial-scale=1.0">
-	<link rel="stylesheet" type="text/css" href="style.css">
-	<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
-	<title>Contact Page</title>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Chandani Mourya | Links</title>
+<meta name="robots" content="noindex" />
+<script>try{document.documentElement.setAttribute("data-theme",localStorage.getItem("theme-v3")||"light")}catch(e){}</script>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=Fraunces:ital,opsz,wght@0,9..144,600;1,9..144,400&display=swap" rel="stylesheet" />
+<style>
+[data-theme="light"]{--paper:#f4efe4;--ink:#17233f;--soft:#4d5671;--faint:#5f6578;--rule:rgba(23,35,63,.16);--tomato:#e4492b;--card:#fbf8f0}
+[data-theme="dark"]{--paper:#0c0b0a;--ink:#f1ead9;--soft:#b9b4a8;--faint:#9b968a;--rule:rgba(241,234,217,.16);--tomato:#ff7a59;--card:#151311}
+*{box-sizing:border-box;margin:0;padding:0}
+body{min-height:100vh;display:grid;place-items:center;padding:40px 20px;background:var(--paper);color:var(--ink);font:400 17px/1.6 "DM Sans",system-ui,sans-serif;-webkit-font-smoothing:antialiased;background-image:radial-gradient(var(--rule) 1px,transparent 1.2px);background-size:26px 26px}
+main{width:min(100%,440px);text-align:center}
+.av{width:116px;height:116px;margin:0 auto 18px;padding:6px;border:1.5px solid var(--ink);border-radius:50%;background:var(--card);box-shadow:5px 5px 0 var(--ink);transform:rotate(-3deg)}
+.av img{width:100%;height:100%;border-radius:50%;object-fit:cover}
+h1{font:600 2rem/1.15 "Fraunces",Georgia,serif;letter-spacing:-.02em}
+.sub{margin:6px 0 28px;color:var(--soft);font:400 13px "DM Mono",monospace}
+.lk{display:flex;align-items:center;gap:16px;margin-bottom:14px;padding:12px 18px;border:1.5px solid var(--ink);border-radius:14px;background:var(--card);box-shadow:4px 4px 0 var(--ink);color:var(--ink);text-decoration:none;text-align:left;transition:transform .15s,box-shadow .15s}
+.lk:hover{transform:translate(-2px,-2px);box-shadow:6px 6px 0 var(--tomato)}
+.lk img{width:40px;height:40px;object-fit:contain;border-radius:8px}
+.lk span{flex:1;font-weight:700}
+.lk b{color:var(--faint);font-weight:400}
+:focus-visible{outline:2px dashed var(--tomato);outline-offset:4px}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
 </head>
 <body>
-	<!-- <div class="big_container"> -->
-		<div class="container p-5 ">
-			<div class="sub_container">
-				<div class="image-container mx-auto">
-					<img src="chandani.jpg" alt="" class="Image">
-				</div>
-				<div class="head_title text-center my-3">
-					<h4>Chandani Mourya</h4>
-				</div>
-			</div>
-			<div class="sub_container_links mt-3 ">
-
-				<div class="sub_link my-4 p-2 shadow" >
-					<a href="https://chandanimourya.netlify.app/" class="text-decoration-none d-flex align-items-center" target=”_blank”>
-						<div class="image-container-sub ms-2">
-							<img src="logo.png" alt="" class="sub_Image">
-						</div>
-						<span class="ms-4">Portfolio</span>
-					</a>
-				</div>
-
-				<div class="sub_link my-4 p-2 shadow">
-					<a href="https://github.com/ChandaniM" class="text-decoration-none d-flex align-items-center "  target=”_blank”
-					>
-						<div class="image-container-sub ms-2">
-							<img src="Github.png" alt="" class="sub_Image">
-						</div>
-						<span class="ms-4">Github</span>
-					</a>
-				</div>
-
-				<div class="sub_link my-4 p-2 shadow">
-					<a href="https://www.linkedin.com/in/chandani-mourya-8069a1198/" class="text-decoration-none d-flex align-items-center"  target=”_blank”>
-						<div class="image-container-sub ms-2">
-							<img src="lin.png" alt="" class="sub_Image">
-						</div>
-						<span class="ms-4">Linkedin</span>
-					</a>
-				</div>
-
-				<div class="sub_link my-4 p-2 shadow">
-					<a href="https://chandanimourya.medium.com/" class="text-decoration-none d-flex align-items-center"  target=”_blank”>
-						<div class="image-container-sub ms-2">
-							<img src="Medium.png" alt="" class="sub_Image">
-						</div>
-						<span class="ms-4">Medium</span>
-					</a>
-				</div>
-				
-				<div class="sub_link my-4 p-2 shadow">
-					<a href="https://www.sololearn.com/profile/6578118" class="text-decoration-none d-flex align-items-center" target=”_blank”>
-						<div class="image-container-sub ms-2">
-							<img src="solo.png" alt="" class="sub_Image">
-						</div>
-						<span class="ms-4">Sololearn</span>
-					</a>
-				</div>
-
-				<div class="sub_link my-4 p-2 shadow">
-					<a href="mailto:chandanimourya5@gmail.com" class="text-decoration-none d-flex align-items-center" target=”_blank”>
-						<div class="image-container-sub ms-2">
-							<img src="envelope-solid.svg" alt="" class="sub_Image">
-						</div>
-						<span class="ms-4">Contact me </span>
-					</a>
-				</div>
-				
-			</div>	
-		</div>
-	<!-- </div> -->
-	<!-- script tags  -->
-	<script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.9.2/dist/umd/popper.min.js" integrity="sha384-IQsoLXl5PILFhosVNubq5LC7Qb9DXgDA9i+tQ8Zj3iwWAwPtgFTxbJ8NT4GN1R8p" crossorigin="anonymous"></script>
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.min.js" integrity="sha384-cVKIPhGWiC2Al4u+LWgxfKTRIcfu0JTxR+EQDz/bgldoEyl4H0zUF0QKbrJ0EcQF" crossorigin="anonymous"></script>
+<main>
+<div class="av"><img src="chandani.jpg" alt="Chandani Mourya" width="104" height="104" /></div>
+<h1>Chandani Mourya</h1>
+<p class="sub">software engineer · frontend developer</p>
+<a class="lk" href="https://chandanimourya.netlify.app/" target="_blank" rel="noopener noreferrer"><img src="logo.png" alt="" width="40" height="40"><span>Portfolio</span><b aria-hidden="true">↗</b></a>
+<a class="lk" href="https://github.com/ChandaniM" target="_blank" rel="noopener noreferrer"><img src="GitHub.png" alt="" width="40" height="40"><span>Github</span><b aria-hidden="true">↗</b></a>
+<a class="lk" href="https://www.linkedin.com/in/chandani-mourya-8069a1198/" target="_blank" rel="noopener noreferrer"><img src="lin.png" alt="" width="40" height="40"><span>Linkedin</span><b aria-hidden="true">↗</b></a>
+<a class="lk" href="https://chandanimourya.medium.com/" target="_blank" rel="noopener noreferrer"><img src="Medium.png" alt="" width="40" height="40"><span>Medium</span><b aria-hidden="true">↗</b></a>
+<a class="lk" href="https://www.sololearn.com/profile/6578118" target="_blank" rel="noopener noreferrer"><img src="solo.png" alt="" width="40" height="40"><span>Sololearn</span><b aria-hidden="true">↗</b></a>
+<a class="lk" href="mailto:chandanimourya5@gmail.com"><img src="envelope-solid.svg" alt="" width="40" height="40"><span>Contact me</span><b aria-hidden="true">↗</b></a>
+</main>
 </body>
 </html>

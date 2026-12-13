@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Chandani Mourya | Software Engineer &amp; Frontend Developer</title>
+<meta name="description" content="Chandani Mourya is a Mumbai-based software engineer specializing in frontend development with Angular and React, with experience in performance, enterprise applications, and full-stack projects." />
+<meta name="robots" content="index, follow" />
+<link rel="canonical" href="https://chandanimourya.netlify.app/" />
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://chandanimourya.netlify.app/" />
+<meta property="og:title" content="Chandani Mourya | Frontend Developer &amp; Website Builder" />
+<meta property="og:description" content="Software engineer with 4+ years of Angular &amp; React experience. I build fast, mobile-friendly websites, online stores and web apps for businesses." />
+<meta property="og:image" content="https://chandanimourya.netlify.app/illustration/my_profile_.png" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="keywords" content="Chandani Mourya, software engineer, frontend developer, Angular developer, React developer, freelance web developer, website developer Mumbai, e-commerce website" />
+<link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png" />
+<link rel="icon" type="image/png" sizes="32x32" href="./favicon-32x32.png" />
+<link rel="icon" type="image/png" sizes="16x16" href="./favicon-16x16.png" />
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Chandani Mourya","jobTitle":"Frontend Developer","description":"Mumbai-based software engineer specializing in frontend development with Angular and React.","url":"https://chandanimourya.netlify.app/","email":"chandani.mourya.dev@gmail.com","address":{"@type":"PostalAddress","addressLocality":"Mumbai","addressCountry":"IN"},"sameAs":["https://www.linkedin.com/in/chandani-mourya-dev/","https://github.com/ChandaniM"],"knowsAbout":["Angular","React","TypeScript","Node.js","MongoDB"]}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&family=Caveat:wght@500;600&display=swap" rel="stylesheet" />
+<style>
+:root{
+  --sans:"Geist","Inter",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --mono:"Geist Mono",ui-monospace,SFMono-Regular,Menlo,monospace;
+  --hand:"Caveat","Bradley Hand",cursive;
+  --col:720px; --wide:1040px;
+}
+[data-theme="dark"]{--bg:#0a0a0a;--fg:#edebe6;--mute:#a1a099;--dim:#6f6e68;--line:rgba(237,235,230,.1);--line2:rgba(237,235,230,.2);--hover:rgba(237,235,230,.05);--note:#e8b04a;--btn:#edebe6;--btn-fg:#0a0a0a;--ok:#5ec27e}
+[data-theme="light"]{--bg:#f6f3ec;--fg:#1b1a17;--mute:#5d5b54;--dim:#8d8a80;--line:rgba(27,26,23,.12);--line2:rgba(27,26,23,.25);--hover:rgba(27,26,23,.05);--note:#b4730e;--btn:#1b1a17;--btn-fg:#f6f3ec;--ok:#2f9b57}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--fg);font:400 16px/1.65 var(--sans);-webkit-font-smoothing:antialiased;transition:background .25s,color .25s}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+ul{list-style:none}
+::selection{background:var(--fg);color:var(--bg)}
+:focus-visible{outline:2px solid var(--note);outline-offset:3px;border-radius:4px}
+.wrap{width:min(100% - 40px,var(--wide));margin-inline:auto}
+.mono{font-family:var(--mono);font-size:12px;letter-spacing:.01em}
+.note{font:600 22px/1 var(--hand);color:var(--note);white-space:nowrap}
+
+/* header */
+header.top{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:56px}
+.logo{font-weight:500;font-size:15px;letter-spacing:-.01em}
+nav{display:flex;align-items:center;gap:22px;font-size:14px;color:var(--mute)}
+nav a:hover{color:var(--fg)}
+.tg{display:flex;align-items:center;gap:10px}
+.icon{width:32px;height:32px;display:grid;place-items:center;border-radius:8px;border:0;background:none;color:var(--mute);cursor:pointer}
+.icon:hover{background:var(--hover);color:var(--fg)}
+.hint{position:absolute;right:20px;top:60px;display:flex;align-items:center;gap:6px;pointer-events:none;transition:opacity .4s}
+.hint.gone{opacity:0}
+.menu{display:none}
+
+/* hero */
+.hero{padding:clamp(72px,12vw,140px) 0 56px}
+.status{display:inline-flex;align-items:center;gap:9px;color:var(--mute)}
+.status i{width:7px;height:7px;border-radius:50%;background:var(--ok)}
+h1{font:500 clamp(2.8rem,8.6vw,5.4rem)/1 var(--sans);letter-spacing:-.05em;margin:22px 0 0}
+.h1row{display:flex;align-items:flex-end;gap:18px;flex-wrap:wrap}
+.h1row .note{padding-bottom:.9em;transform:rotate(-3deg)}
+.intro{max-width:30em;margin-top:22px;font-size:clamp(1.05rem,2vw,1.2rem);color:var(--mute);line-height:1.6}
+.intro b{color:var(--fg);font-weight:400}
+.where{margin-top:14px;color:var(--dim)}
+.cta{display:flex;align-items:center;flex-wrap:wrap;gap:16px;margin-top:30px}
+.pill{display:inline-flex;align-items:center;gap:8px;height:42px;padding:0 20px;border-radius:999px;background:var(--btn);color:var(--btn-fg);font:500 14px var(--sans);border:0;cursor:pointer;transition:transform .2s,opacity .2s}
+.pill:hover{transform:translateY(-1px);opacity:.9}
+.mail{font-size:14px;color:var(--mute);border-bottom:1px solid var(--line2);padding-bottom:1px}
+.mail:hover{color:var(--fg)}
+.cta .note{transform:rotate(-4deg)}
+.stack{margin-top:40px}
+.stack>span{display:block;color:var(--dim);margin-bottom:10px}
+.stack ul{display:flex;flex-wrap:wrap;gap:8px 8px}
+.stack li{font:400 12.5px var(--mono);padding:5px 11px;border:1px solid var(--line);border-radius:999px;color:var(--mute)}
+
+.stats{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-top:56px}
+.stat{padding:30px 0 28px 0}
+.stat+.stat{padding-left:24px}
+.stat b{display:block;font:500 clamp(1.9rem,4vw,2.6rem)/1 var(--sans);letter-spacing:-.04em}
+.stat span{display:block;margin-top:8px;font-size:13.5px;color:var(--mute);line-height:1.4;max-width:15em}
+
+/* sections */
+section{padding:clamp(56px,9vw,104px) 0;scroll-margin-top:56px}
+.sh{display:flex;align-items:baseline;justify-content:space-between;gap:16px;margin-bottom:36px}
+h2{font:500 clamp(1.6rem,3.4vw,2.1rem)/1.15 var(--sans);letter-spacing:-.04em}
+.sh .mono{color:var(--dim)}
+.lede{max-width:34em;color:var(--mute);margin:-18px 0 36px}
+
+/* work */
+.tabs{display:flex;gap:4px;margin-bottom:28px;flex-wrap:wrap}
+.tabs button{height:32px;padding:0 13px;border-radius:999px;border:1px solid transparent;background:none;color:var(--mute);font:400 13.5px var(--sans);cursor:pointer}
+.tabs button:hover{color:var(--fg)}
+.tabs button[aria-pressed="true"]{border-color:var(--line2);color:var(--fg)}
+.feat{display:grid;grid-template-columns:1fr 1fr;gap:28px 24px;margin-bottom:8px}
+.fp{display:block}
+.fp.hide,.row.hide{display:none}
+.shot{aspect-ratio:16/10;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--hover)}
+.shot img{width:100%;height:100%;object-fit:cover;object-position:top left;transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+.fp:hover .shot img{transform:scale(1.03)}
+.fp .cap{display:flex;justify-content:space-between;gap:12px;align-items:baseline;margin-top:14px}
+.fp h3{font:500 17px/1.3 var(--sans);letter-spacing:-.02em}
+.fp .kind{color:var(--dim);white-space:nowrap}
+.fp p{margin-top:4px;color:var(--mute);font-size:14.5px;line-height:1.55}
+.list{margin-top:36px;border-top:1px solid var(--line)}
+.row{display:grid;grid-template-columns:36px 1fr auto;gap:16px;align-items:baseline;padding:18px 0;border-bottom:1px solid var(--line);transition:padding .25s,background .2s}
+.row:hover{padding-left:10px;background:linear-gradient(90deg,var(--hover),transparent)}
+.row .n{color:var(--dim)}
+.row h3{font:500 16px/1.35 var(--sans);letter-spacing:-.015em}
+.row p{color:var(--mute);font-size:14px;margin-top:2px}
+.row .tg2{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end;color:var(--dim)}
+.row .arr{color:var(--dim);transition:transform .25s,color .2s}
+.row:hover .arr{transform:translateX(3px);color:var(--fg)}
+
+/* services */
+.svc{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid var(--line)}
+.sv{padding:28px 28px 30px 0;border-bottom:1px solid var(--line)}
+.sv:nth-child(even){padding-left:28px;padding-right:0;border-left:1px solid var(--line)}
+.sv .n{color:var(--dim)}
+.sv h3{font:500 18px/1.3 var(--sans);letter-spacing:-.025em;margin:10px 0 6px}
+.sv p{color:var(--mute);font-size:14.5px}
+.sv li{color:var(--mute);font-size:14px;padding:2px 0 2px 16px;position:relative}
+.sv li::before{content:"–";position:absolute;left:0;color:var(--dim)}
+.sv ul{margin-top:12px}
+.proc{margin-top:48px}
+.proc h3{font:500 15px var(--sans);margin-bottom:14px}
+.proc ol{list-style:none;counter-reset:s;display:grid;grid-template-columns:repeat(5,1fr);gap:20px}
+.proc li{counter-increment:s;font-size:14px;color:var(--mute);line-height:1.5}
+.proc li::before{content:"0" counter(s);display:block;font:400 12px var(--mono);color:var(--note);margin-bottom:6px}
+.proc li b{display:block;color:var(--fg);font-weight:500;font-size:14.5px;margin-bottom:2px}
+
+/* experience */
+.job{display:grid;grid-template-columns:200px 1fr;gap:28px;padding:30px 0;border-top:1px solid var(--line)}
+.job:last-child{border-bottom:1px solid var(--line)}
+.job .when{color:var(--dim);padding-top:4px}
+.job h3{font:500 18px/1.35 var(--sans);letter-spacing:-.025em}
+.job .co{color:var(--mute);font-size:14.5px;margin-top:1px}
+.job ul{margin-top:14px;display:grid;gap:9px}
+.job li{position:relative;padding-left:18px;color:var(--mute);font-size:14.5px;line-height:1.65}
+.job li::before{content:"–";position:absolute;left:0;color:var(--dim)}
+.job li b{color:var(--fg);font-weight:500}
+.job .more{display:none}.job.open .more{display:grid}
+.job .stack ul{display:flex;margin-top:0}
+.job .stack li{padding:5px 11px;color:var(--mute);font-size:12.5px;line-height:1.65}
+.job .stack li::before{content:none}
+.tog{margin-top:12px;background:none;border:0;color:var(--fg);font:400 13.5px var(--sans);cursor:pointer;border-bottom:1px solid var(--line2);padding:0 0 1px}
+.job .stack{margin-top:18px}
+
+/* skills + about */
+.sk{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+.sk h3{font:500 15px var(--sans);margin-bottom:8px}
+.sk p{font:400 13.5px/1.9 var(--mono);color:var(--mute)}
+.prose{max-width:var(--col)}
+.prose p{color:var(--mute);font-size:1.05rem;line-height:1.75;margin-bottom:18px}
+.prose p b{color:var(--fg);font-weight:400}
+.prose .win{margin-top:28px;padding-top:20px;border-top:1px solid var(--line);font-size:.95rem}
+
+/* contact */
+.hello{font:500 clamp(2.2rem,6.5vw,4.4rem)/1.02 var(--sans);letter-spacing:-.05em}
+.hello a{border-bottom:2px solid var(--line2);transition:border-color .2s}
+.hello a:hover{border-color:var(--fg)}
+.links{display:flex;flex-wrap:wrap;gap:8px 26px;margin-top:30px;font-size:14.5px;color:var(--mute)}
+.links a{border-bottom:1px solid var(--line2);padding-bottom:1px}.links a:hover{color:var(--fg)}
+.cwrap{display:flex;align-items:flex-end;gap:14px;flex-wrap:wrap}
+.cwrap .note{transform:rotate(-4deg);padding-bottom:1.1em}
+footer{padding:28px 0 56px;color:var(--dim)}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:22px}
+.toast{position:fixed;left:50%;bottom:28px;transform:translate(-50%,16px);padding:9px 16px;border-radius:999px;background:var(--fg);color:var(--bg);font:500 13px var(--sans);opacity:0;pointer-events:none;transition:.25s;z-index:50}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+.js .rv{opacity:0;transform:translateY(10px);transition:opacity .6s,transform .6s cubic-bezier(.2,.7,.2,1)}
+.js .rv.in{opacity:1;transform:none}
+
+@media (max-width:860px){
+  nav a{display:none}.menu{display:grid}
+  .stats{grid-template-columns:1fr 1fr}.stat:nth-child(3){padding-left:0}.stat:nth-child(n+3){border-top:1px solid var(--line)}.stat:nth-child(2n){padding-left:24px;border-left:1px solid var(--line)}
+  .feat{grid-template-columns:1fr}
+  .svc{grid-template-columns:1fr}.sv:nth-child(even){padding-left:0;border-left:0}.sv{padding-right:0}
+  .proc ol{grid-template-columns:1fr 1fr}
+  .job{grid-template-columns:1fr;gap:6px}
+  .sk{grid-template-columns:1fr}
+  .row{grid-template-columns:28px 1fr}.row .tg2,.row .arr{display:none}
+  .hint,.h1row .note{display:none}
+}
+.drawer{position:fixed;inset:0;z-index:40;background:var(--bg);display:none;flex-direction:column;justify-content:center;padding:0 28px;gap:4px}
+.drawer.open{display:flex}
+.drawer a{font:500 2.4rem/1.3 var(--sans);letter-spacing:-.04em}
+.drawer .icon{position:absolute;top:12px;right:14px}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}html{scroll-behavior:auto}.rv{opacity:1!important;transform:none!important}}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="logo" href="#top">chandani mourya</a>
+  <div class="tg">
+    <nav aria-label="Primary"><a href="#work">work</a><a href="#services">services</a><a href="#experience">experience</a><a href="#about">about</a><a href="#contact">contact</a></nav>
+    <button class="icon" id="theme" aria-label="Switch between dark and light"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401"/></svg></button>
+    <button class="icon menu" id="menu" aria-label="Open menu"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 8h16M4 16h16"/></svg></button>
+  </div>
+</div>
+  <div class="hint note" id="hint" aria-hidden="true">↖ dark or light, your pick</div>
+</header>
+<div class="drawer" id="drawer">
+  <button class="icon" id="close" aria-label="Close menu"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  <a href="#work">work</a><a href="#services">services</a><a href="#experience">experience</a><a href="#about">about</a><a href="#contact">contact</a>
+</div>
+
+<main id="top">
+<div class="hero"><div class="wrap">
+  <div class="status mono rv"><i></i>open to freelance and full-time work</div>
+  <div class="h1row rv"><h1>chandani mourya</h1><span class="note">(frontend, mostly)</span></div>
+  <p class="intro rv">I'm a software engineer. I build web apps with <b>Angular, React and Node.js</b> for companies, and websites and online stores for small businesses.</p>
+  <p class="where mono rv">mumbai, india · <span id="clock"></span></p>
+  <div class="cta rv">
+    <a class="pill" href="#contact">start a project</a>
+    <a class="mail" href="mailto:chandani.mourya.dev@gmail.com" id="mailto">chandani.mourya.dev@gmail.com</a>
+    <span class="note">free quote, no pressure</span>
+  </div>
+  <div class="stack rv">
+    <span class="mono">what I work with</span>
+    <ul><li>angular</li><li>react</li><li>typescript</li><li>node.js</li><li>rxjs</li><li>mongodb</li><li>postgresql</li><li>aws</li><li>docker</li><li>kubernetes</li></ul>
+  </div>
+  <div class="stats rv">
+    <div class="stat"><b>4+</b><span>years building enterprise web products</span></div>
+    <div class="stat"><b>40%</b><span>faster app, from lifecycle fixes and lazy loading</span></div>
+    <div class="stat"><b>20+</b><span>client deployments as a certified M-Files engineer</span></div>
+    <div class="stat"><b>500+</b><span>users reached by multilingual broadcasts I built</span></div>
+  </div>
+</div></div>
+
+<section id="work"><div class="wrap">
+  <div class="sh rv"><h2>selected work</h2><span class="mono">8 projects</span></div>
+  <div class="tabs rv" role="group" aria-label="Filter projects">
+    <button aria-pressed="true" data-f="all">all</button><button aria-pressed="false" data-f="client">client work</button><button aria-pressed="false" data-f="mine">my projects</button><button aria-pressed="false" data-f="ai">built by my AI team</button>
+  </div>
+  <div class="feat" id="feat"></div>
+  <div class="list" id="list"></div>
+</div></section>
+
+<section id="services"><div class="wrap">
+  <div class="sh rv"><h2>work with me</h2><span class="mono">freelance</span></div>
+  <p class="lede rv">Need a website or web app for your business? I design and build fast, mobile-friendly sites and keep you involved from the first demo to launch day.</p>
+  <div class="svc rv">
+    <div class="sv"><span class="n mono">01</span><h3>Business websites</h3><p>For shops, clinics, studios, consultants and personal brands.</p><ul><li>Custom design that matches your brand</li><li>Works on mobile, tablet and desktop</li><li>Contact forms, WhatsApp and Google Maps</li><li>Basic SEO</li></ul></div>
+    <div class="sv"><span class="n mono">02</span><h3>Online stores</h3><p>For businesses ready to sell online.</p><ul><li>Product catalogue, search and filters</li><li>Cart, wishlist and checkout flow</li><li>Admin panel to manage products and stock</li></ul></div>
+    <div class="sv"><span class="n mono">03</span><h3>Web apps and dashboards</h3><p>For teams that need an internal tool or customer portal.</p><ul><li>Logins with roles and permissions</li><li>Dashboards, reports and charts</li><li>Integrations with your existing tools</li></ul></div>
+    <div class="sv"><span class="n mono">04</span><h3>Redesign and speed-up</h3><p>For existing sites that feel slow, old or broken.</p><ul><li>Modern redesign of an outdated site</li><li>Faster loading, better mobile experience</li><li>Bug fixes, new features, ongoing support</li></ul></div>
+  </div>
+  <div class="proc rv">
+    <h3>how we'd work together</h3>
+    <ol>
+      <li><b>Discovery call</b>Tell me about your business, goals and budget.</li>
+      <li><b>Written quote</b>Scope, timeline and price before any work starts.</li>
+      <li><b>Demo first</b>A working preview so you see the direction early.</li>
+      <li><b>Build with updates</b>Progress you can click through and comment on.</li>
+      <li><b>Launch and support</b>Domain, hosting, go-live and fixes after.</li>
+    </ol>
+  </div>
+</div></section>
+
+<section id="experience"><div class="wrap">
+  <div class="sh rv"><h2>experience</h2><span class="mono">4+ years</span></div>
+  <div>
+    <article class="job rv"><div class="when mono">may 2024 – present</div><div>
+      <h3>Software Engineer</h3><div class="co">Flair Labs · full-time · Mumbai</div>
+      <ul>
+        <li>Built Angular apps from scratch with reusable components, RxJS services and dynamic forms. <b>Improved performance by 40%</b> by fixing subscription and lifecycle issues and adding lazy loading.</li>
+        <li>Led a frontend team while owning modules end to end, from technical design to testing and deployment.</li>
+        <li>Delivered <b>20+ M-Files client deployments</b> as a Certified M-Files Solution Engineer and Developer.</li>
+        <li>Built a React and TypeScript <b>Reports module</b> with micro-frontends, configurable report generation and a dashboard with 10+ widget types and 5+ chart formats.</li>
+      </ul>
+      <ul class="more">
+        <li>Designed multi-tenant frontend and API data isolation, plus multilingual announcements for one-click broadcasts to <b>500+ users</b> and real-time SMS notifications.</li>
+        <li>Built an RFQ module in Python, XML and PostgreSQL with AWS S3 file processing, webhooks and business-rule calculations.</li>
+        <li>Built a debounced search with autocomplete suggestions and keyword highlighting for large result sets.</li>
+        <li>Built publication navigation and Git-diff-style version comparison, with hierarchical table-of-contents navigation.</li>
+        <li>Developed M-Files VAF applications with multi-step workflows and an internal CRM, integrating Outlook, SharePoint, AWS S3, DocuSign and Microsoft Teams.</li>
+      </ul>
+      <button class="tog" type="button">show more</button>
+      <div class="stack"><ul><li>angular</li><li>typescript</li><li>react</li><li>rxjs</li><li>aws</li><li>kubernetes</li><li>terraform</li></ul></div>
+    </div></article>
+    <article class="job rv"><div class="when mono">nov 2022 – may 2024</div><div>
+      <h3>Associate Software Engineer</h3><div class="co">Flair Labs · full-time · Mumbai</div>
+      <ul><li>Worked on design, development and delivery of enterprise apps across frontend and full-stack, focused on scalability, performance and reusable architecture.</li><li>Built fully responsive Angular interfaces for a multinational certification and compliance client, following company coding standards.</li></ul>
+    </div></article>
+    <article class="job rv"><div class="when mono">aug 2022 – nov 2022</div><div>
+      <h3>Software Engineer Intern</h3><div class="co">Flair Labs · internship · Mumbai</div>
+      <ul><li>Started my career on frontend and backend tasks, and got productive quickly in the Elixir and Phoenix ecosystem.</li></ul>
+    </div></article>
+    <article class="job rv"><div class="when mono">mar 2020 – jul 2020</div><div>
+      <h3>Web Development Intern</h3><div class="co">Cloud Counselage · internship · Mumbai</div>
+      <ul><li>Built web app features and Node.js backend integrations in my first full-stack role.</li></ul>
+    </div></article>
+  </div>
+</div></section>
+
+<section id="about"><div class="wrap">
+  <div class="sh rv"><h2>about</h2><span class="mono">mumbai</span></div>
+  <div class="prose rv">
+    <p>I'm a software engineer from Mumbai. I always loved sketching, and I think that's what pulled me into frontend: <b>taking an idea from my head and making it real on screen.</b></p>
+    <p>I work in Angular, React and Svelte, and care about responsive design, performance, testing and a smooth experience. I also wanted to know what happens after a click, so I learned Node.js and Express, SQL and NoSQL databases, and DevOps. How does an app reach its users? What happens when traffic spikes or a server goes down?</p>
+    <p>As a freelancer I start with your idea, find out what you really need, show a demo, then build it with you step by step. Good software is as much <b>listening and clear communication</b> as code.</p>
+    <p class="win">Flair Labs Hackathon 2023, winning team (Team Clippers). I built production-ready screens and the Grafana dashboards the team used for real-time monitoring.</p>
+  </div>
+</div></section>
+
+<section id="contact"><div class="wrap">
+  <div class="cwrap rv"><p class="hello">have a project?<br/><a href="mailto:chandani.mourya.dev@gmail.com">say hello.</a></p><span class="note">I'll reply with next steps</span></div>
+  <div class="links rv">
+    <a href="mailto:chandani.mourya.dev@gmail.com">email</a>
+    <button class="mail" id="copy" type="button" style="background:none;border-width:0 0 1px;font:inherit;color:inherit;cursor:pointer">copy address</button>
+    <a href="https://www.linkedin.com/in/chandani-mourya-dev/" target="_blank" rel="noopener noreferrer">linkedin ↗</a>
+    <a href="https://github.com/ChandaniM" target="_blank" rel="noopener noreferrer">github ↗</a>
+    <a href="https://drive.google.com/file/d/17G0ePOmaJe_RM-k91b8urmJSq9ywe5pi/view?usp=sharing" target="_blank" rel="noopener noreferrer">resume ↗</a>
+  </div>
+</div></section>
+</main>
+<footer><div class="wrap mono"><span>© <span id="yr"></span> chandani mourya</span><span>hand-built, no template</span></div></footer>
+<div class="toast" id="toast" role="status">email copied</div>
+
+<script>
+(function(){
+  document.documentElement.classList.add('js');
+  var $=function(s,r){return (r||document).querySelector(s)},$$=function(s,r){return [].slice.call((r||document).querySelectorAll(s))};
+  $('#yr').textContent=new Date().getFullYear();
+  function tick(){$('#clock').textContent=new Date().toLocaleTimeString('en-IN',{hour:'numeric',minute:'2-digit',timeZone:'Asia/Kolkata',hour12:true}).toLowerCase()+' ist'}
+  tick();setInterval(tick,30000);
+
+  var root=document.documentElement,sv=null;try{sv=localStorage.getItem('theme')}catch(e){}
+  if(sv)root.dataset.theme=sv;
+  $('#theme').onclick=function(){var t=root.dataset.theme==='dark'?'light':'dark';root.dataset.theme=t;try{localStorage.setItem('theme',t)}catch(e){}$('#hint').classList.add('gone')};
+  setTimeout(function(){$('#hint').classList.add('gone')},6500);
+
+  var d=$('#drawer');$('#menu').onclick=function(){d.classList.add('open')};$('#close').onclick=function(){d.classList.remove('open')};
+  $$('a',d).forEach(function(a){a.onclick=function(){d.classList.remove('open')}});
+
+  $('#copy').onclick=function(){var t=$('#toast'),f=function(){t.classList.add('show');setTimeout(function(){t.classList.remove('show')},1700)};
+    if(navigator.clipboard)navigator.clipboard.writeText('chandani.mourya.dev@gmail.com').then(f,f);else f()};
+
+  var P=[
+   {t:'Medical Report Explainer',k:'my project',c:'mine',h:'projects/medical-report-explainer.html',img:'media/demos/medical-report-explainer.jpg',p:'Explains lab reports in plain words, with trusted medical sources.',s:'ai · react · node.js'},
+   {t:'Mourya Hospitality Catering',k:'client · live',c:'client',h:'projects/mourya-hospitality-catering.html',img:'media/demos/catering.jpg',p:'Live website for a Mumbai caterer: menus, photos and event booking.',s:'angular · sanity · express'},
+   {t:'BudgetWise',k:'my project',c:'mine',h:'projects/budgetwise.html',img:'media/demos/budgetwise.jpg',p:'Budget planner with an AI that answers from your own records.',s:'ai · react · node.js'},
+   {t:'Finance Tracker',k:'built by my AI team',c:'ai',h:'projects/finance-tracker.html',img:'media/demos/finance-tracker.jpg',p:'Salary, spending and investments in one place.',s:'ai agents · python · django'},
+   {t:'Uphar Gift Shop',k:'client',c:'client',h:'projects/uphar-gift-shop.html',p:'Online gift store with an admin panel the owner uses daily.',s:'react · typescript'},
+   {t:'Organization Management and RBAC',k:'my project',c:'mine',h:'projects/organization-management-rbac.html',p:'Company workspace with secure, role-based access for every user.',s:'react · node.js · mongodb'},
+   {t:'Software Factory',k:'built by my AI team',c:'ai',h:'projects/software-factory.html',p:'My AI development team: seven agents, with me approving each step.',s:'claude code · workflow design'},
+   {t:'Luxury Events and Weddings Portal',k:'client · concept',c:'client',h:'projects/luxury-events-portal.html',p:'Concept site for a luxury events and weddings brand.',s:'react · typescript · sanity'}
+  ];
+  var withImg=P.filter(function(p){return p.img}),rest=P.filter(function(p){return !p.img});
+  $('#feat').innerHTML=withImg.map(function(p){return '<a class="fp" data-c="'+p.c+'" href="'+p.h+'"><div class="shot"><img src="'+p.img+'" alt="Screenshot of '+p.t+'" loading="lazy" width="1280" height="800"></div><div class="cap"><h3>'+p.t+'</h3><span class="kind mono">'+p.k+'</span></div><p>'+p.p+'</p></a>'}).join('');
+  $('#list').innerHTML=rest.map(function(p,i){return '<a class="row" data-c="'+p.c+'" href="'+p.h+'"><span class="n mono">0'+(i+5)+'</span><div><h3>'+p.t+'</h3><p>'+p.p+'</p></div><span class="tg2 mono">'+p.k+' · '+p.s+' <span class="arr">→</span></span></a>'}).join('');
+  $$('.tabs button').forEach(function(b){b.onclick=function(){
+    $$('.tabs button').forEach(function(x){x.setAttribute('aria-pressed',x===b)});
+    var f=b.dataset.f;$$('.fp,.row').forEach(function(e){e.classList.toggle('hide',f!=='all'&&e.dataset.c!==f)});
+  }});
+
+  $$('.tog').forEach(function(b){b.onclick=function(){var j=b.closest('.job'),o=j.classList.toggle('open');b.textContent=o?'show less':'show more'}});
+
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.1});
+  $$('.rv').forEach(function(el){io.observe(el)});
+  function inView(){$$('.rv:not(.in)').forEach(function(el){if(el.getBoundingClientRect().top<innerHeight*.95)el.classList.add('in')})}
+  inView();addEventListener('scroll',inView,{passive:true});
+  setTimeout(function(){if(!$$('.rv.in').length)$$('.rv').forEach(function(el){el.classList.add('in')})},900);
+})();
+</script>
+</body>
+</html>
