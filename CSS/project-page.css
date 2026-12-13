@@ -2,24 +2,24 @@
    with larger text and a comfortable reading width so anyone can follow the story. */
 :root,
 [data-theme="dark"] {
-  --bg: #080b10;
-  --bg2: #0d1117;
-  --surface: #111720;
-  --border: #1e2a38;
-  --text: #ffffff;
-  --muted: rgba(255, 255, 255, 0.72);
+  --bg: #0a0c12;
+  --bg2: #0d1017;
+  --surface: #12161f;
+  --border: rgba(255, 255, 255, 0.08);
+  --text: #f4f5f7;
+  --muted: #b8bfcc;
   --accent: #a78bfa;
-  --on-accent: #080b10;
+  --on-accent: #0a0c12;
   --pj-client: #fbbf24;
   --pj-mine: #c4b5fd;
   --pj-ai: #5eead4;
   color-scheme: dark;
 }
 [data-theme="light"] {
-  --bg: #f4f6fa;
-  --bg2: #eaecf2;
+  --bg: #fafafc;
+  --bg2: #f3f4f8;
   --surface: #ffffff;
-  --border: #d0d4e4;
+  --border: rgba(15, 23, 42, 0.09);
   --text: #0f172a;
   --muted: #475569;
   --accent: #6d28d9;
@@ -58,6 +58,7 @@ summary:focus-visible {
 h1,
 h2 {
   font-family: "Playfair Display", Georgia, serif;
+  font-weight: 600;
   line-height: 1.2;
   letter-spacing: -0.01em;
 }

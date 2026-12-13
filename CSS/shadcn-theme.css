@@ -1,0 +1,520 @@
+/* ═══════════════════════════════════════════════════════════════════════════
+   SHADCN-STYLE THEME — recruiter mode (loaded after design-system.css)
+
+   This site is plain HTML with no build step, so it cannot install the shadcn/ui
+   React package. It does adopt shadcn's design-system conventions instead:
+   the same token names (--background, --foreground, --card, --primary, --muted,
+   --accent, --border, --input, --ring, --radius), neutral "zinc" surfaces,
+   hairline borders, a single accent, and the same button/badge/card/input shapes.
+
+   The old variables (--bg, --surface, --text, --accent …) are re-pointed at the
+   shadcn tokens below, so every existing section picks up the new look.
+   If you later move to React, these tokens paste straight into shadcn's globals.css.
+   ═══════════════════════════════════════════════════════════════════════════ */
+
+/* ── 1. shadcn tokens ───────────────────────────────────────────────────── */
+:root {
+  --radius: 0.75rem;
+  --font-display: "Instrument Serif", "Playfair Display", Georgia, serif;
+  --font-ui: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --section-y: clamp(80px, 11vw, 136px);
+  --container: 1120px;
+}
+
+[data-mode="recruiter"][data-theme="dark"] {
+  --background: #09090b;
+  --foreground: #fafafa;
+  --card: #111114;
+  --card-foreground: #fafafa;
+  --popover: #111114;
+  --muted: #18181b;
+  --muted-foreground: #a1a1aa;
+  --primary: #a78bfa;
+  --primary-foreground: #0b0713;
+  --secondary: #1c1c21;
+  --accent-ui: #1f1b2e;
+  --border: rgba(255, 255, 255, 0.08);
+  --input: rgba(255, 255, 255, 0.12);
+  --ring: #a78bfa;
+  --glow: rgba(139, 92, 246, 0.22);
+  --glow-2: rgba(56, 189, 248, 0.1);
+}
+[data-mode="recruiter"][data-theme="light"] {
+  --background: #fcfcfd;
+  --foreground: #09090b;
+  --card: #ffffff;
+  --card-foreground: #09090b;
+  --popover: #ffffff;
+  --muted: #f4f4f5;
+  --muted-foreground: #52525b;
+  --primary: #6d28d9;
+  --primary-foreground: #ffffff;
+  --secondary: #f4f4f5;
+  --accent-ui: #f3effd;
+  --border: rgba(9, 9, 11, 0.09);
+  --input: rgba(9, 9, 11, 0.16);
+  --ring: #6d28d9;
+  --glow: rgba(124, 58, 237, 0.14);
+  --glow-2: rgba(14, 165, 233, 0.08);
+}
+
+/* Legacy names → shadcn tokens */
+[data-mode="recruiter"] {
+  --bg: var(--background);
+  --bg2: color-mix(in srgb, var(--muted) 55%, var(--background));
+  --surface: var(--card);
+  --surface2: var(--muted);
+  --text: var(--foreground);
+  --text-dark: var(--muted-foreground);
+  --text-dim: var(--muted-foreground);
+  --text-muted: color-mix(in srgb, var(--muted-foreground) 82%, var(--background));
+  --accent: var(--primary);
+  --accent2: color-mix(in srgb, var(--primary) 82%, #000);
+  --on-accent: var(--primary-foreground);
+  --accent-soft: color-mix(in srgb, var(--primary) 12%, transparent);
+  --border-strong: color-mix(in srgb, var(--foreground) 18%, transparent);
+  --nav-bg: color-mix(in srgb, var(--background) 72%, transparent);
+  --r-sm: calc(var(--radius) - 4px);
+  --r-md: calc(var(--radius) - 2px);
+  --r-lg: var(--radius);
+  --r-xl: calc(var(--radius) + 8px);
+  --fs-display: clamp(3rem, 8vw, 6rem);
+  --fs-3xl: clamp(2.4rem, 4.6vw, 3.6rem);
+  --shadow-sm: 0 1px 0 color-mix(in srgb, var(--foreground) 4%, transparent) inset, 0 1px 2px rgba(0, 0, 0, 0.25);
+  --shadow-md: 0 12px 32px -12px rgba(0, 0, 0, 0.45);
+  --shadow-lg: 0 28px 70px -24px rgba(0, 0, 0, 0.6);
+}
+[data-mode="recruiter"][data-theme="light"] {
+  --shadow-sm: 0 1px 2px rgba(9, 9, 11, 0.05);
+  --shadow-md: 0 12px 32px -14px rgba(9, 9, 11, 0.16);
+  --shadow-lg: 0 30px 70px -28px rgba(9, 9, 11, 0.24);
+}
+
+/* ── 2. Page backdrop: soft aurora instead of a hard grid ───────────────── */
+.layer-recruiter {
+  background:
+    radial-gradient(60rem 36rem at 12% -8%, var(--glow), transparent 60%),
+    radial-gradient(48rem 32rem at 92% 4%, var(--glow-2), transparent 62%),
+    var(--background);
+  background-attachment: fixed;
+}
+/* the old line grid is dimmed to a faint texture that fades out downward */
+.layer-recruiter::before {
+  opacity: 0.55;
+  -webkit-mask-image: linear-gradient(to bottom, #000 0, transparent 70vh);
+  mask-image: linear-gradient(to bottom, #000 0, transparent 70vh);
+}
+
+/* ── 3. Typography ──────────────────────────────────────────────────────── */
+.layer-recruiter h1,
+.layer-recruiter h2 {
+  font-family: var(--font-display);
+  font-weight: 400;
+  letter-spacing: -0.02em;
+}
+.layer-recruiter .r-sec-title,
+.layer-recruiter .r-contact-headline,
+.layer-recruiter .r-svc-subhead {
+  font-family: var(--font-display);
+  font-weight: 400;
+  letter-spacing: -0.025em;
+  line-height: 1.05;
+}
+.layer-recruiter .r-svc-title,
+.layer-recruiter .r-exp-role,
+.layer-recruiter .r-award-title,
+.layer-recruiter .r-cert-title,
+.layer-recruiter .r-trust-big {
+  font-family: var(--font-ui);
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+.layer-recruiter .r-hero-name {
+  font-family: var(--font-display);
+  font-weight: 400;
+  line-height: 0.95;
+  letter-spacing: -0.035em;
+  background: linear-gradient(180deg, var(--foreground) 35%, color-mix(in srgb, var(--foreground) 55%, transparent));
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+.layer-recruiter .r-mobile-nav a {
+  font-family: var(--font-display);
+  font-weight: 400;
+}
+
+/* ── 4. Buttons (shadcn: default / outline / ghost) ─────────────────────── */
+.layer-recruiter .r-btn-primary,
+.layer-recruiter .r-btn-ghost,
+.layer-recruiter .r-dl-btn,
+.layer-recruiter .cf-submit,
+.layer-recruiter .r-cert-view {
+  min-height: 44px;
+  padding: 0 var(--sp-5);
+  border-radius: var(--r-md);
+  font-weight: 500;
+  font-size: var(--fs-sm);
+}
+.layer-recruiter .r-btn-primary,
+.layer-recruiter .r-dl-btn,
+.layer-recruiter .cf-submit,
+.layer-recruiter .r-cert-view {
+  border: 1px solid color-mix(in srgb, var(--primary) 70%, #fff);
+  background: linear-gradient(180deg, color-mix(in srgb, var(--primary) 92%, #fff), var(--primary));
+  color: var(--primary-foreground);
+  box-shadow:
+    0 1px 0 rgba(255, 255, 255, 0.35) inset,
+    0 8px 24px -8px color-mix(in srgb, var(--primary) 70%, transparent);
+}
+.layer-recruiter .r-btn-primary:hover,
+.layer-recruiter .r-dl-btn:hover,
+.layer-recruiter .cf-submit:hover,
+.layer-recruiter .r-cert-view:hover {
+  background: linear-gradient(180deg, color-mix(in srgb, var(--primary) 100%, #fff), color-mix(in srgb, var(--primary) 88%, #000));
+  color: var(--primary-foreground);
+  transform: translateY(-1px);
+}
+.layer-recruiter .r-btn-ghost {
+  border: 1px solid var(--input);
+  background: color-mix(in srgb, var(--card) 60%, transparent);
+  backdrop-filter: blur(8px);
+}
+.layer-recruiter .r-btn-ghost:hover {
+  background: var(--muted);
+  border-color: var(--border-strong);
+}
+.layer-recruiter .r-btn-link:hover {
+  color: var(--foreground);
+}
+
+/* ── 5. Navigation: floating glass bar ──────────────────────────────────── */
+.layer-recruiter .r-nav {
+  top: 12px;
+  left: 50%;
+  right: auto;
+  width: min(calc(100% - 24px), 1160px);
+  transform: translateX(-50%);
+  padding: 8px 10px 8px 14px;
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  background: var(--nav-bg);
+  -webkit-backdrop-filter: blur(18px) saturate(160%);
+  backdrop-filter: blur(18px) saturate(160%);
+  box-shadow: var(--shadow-md);
+}
+.layer-recruiter .r-nav-links a {
+  min-height: 34px;
+  border-radius: var(--r-sm);
+  font-size: 0.8125rem;
+  font-weight: 500;
+}
+.layer-recruiter .r-nav-links a:hover,
+.layer-recruiter .r-nav-links a[aria-current="true"] {
+  background: var(--muted);
+  color: var(--foreground);
+}
+.layer-recruiter .r-nav .r-dl-btn {
+  min-height: 36px;
+  border-radius: var(--r-sm);
+}
+
+/* ── 6. Hero ────────────────────────────────────────────────────────────── */
+.layer-recruiter .r-hero {
+  min-height: min(100vh, 880px);
+  padding-top: 136px;
+}
+.layer-recruiter .r-hero-badge {
+  border-color: var(--border);
+  background: color-mix(in srgb, var(--card) 70%, transparent);
+  backdrop-filter: blur(8px);
+  color: var(--muted-foreground);
+  font-size: 0.8125rem;
+}
+.layer-recruiter .r-hero-title {
+  margin-top: var(--sp-5);
+  color: var(--foreground);
+  font-family: var(--font-display);
+  font-style: italic;
+  font-weight: 400;
+  font-size: clamp(1.5rem, 2.6vw, 2.1rem);
+  letter-spacing: -0.01em;
+}
+.layer-recruiter .r-hero-desc {
+  max-width: 540px;
+  color: var(--muted-foreground);
+}
+.layer-recruiter .r-hero-facts {
+  grid-template-columns: repeat(3, minmax(0, auto));
+  border-top: 1px solid var(--border);
+}
+.layer-recruiter .r-hero-facts dt {
+  font-size: 0.75rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+.layer-recruiter .r-hero-facts dd {
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: 1.5rem;
+  letter-spacing: -0.01em;
+}
+/* portrait: framed card with glow, like a profile tile */
+.layer-recruiter .r-hero-right {
+  border: 1px solid var(--border);
+  border-radius: var(--r-xl);
+  background:
+    radial-gradient(70% 60% at 50% 30%, var(--glow), transparent 70%),
+    var(--card);
+  box-shadow: var(--shadow-lg);
+}
+.layer-recruiter .r-hero-right::before {
+  display: none;
+}
+.layer-recruiter .r-hero-right img {
+  object-fit: cover;
+  object-position: center top;
+}
+
+/* ── 7. Section headers: small eyebrow + big serif title ────────────────── */
+.layer-recruiter .r-sec-hdr {
+  flex-wrap: wrap;
+  gap: var(--sp-3) var(--sp-4);
+  margin-bottom: var(--sp-7);
+}
+.layer-recruiter .r-sec-num {
+  order: 0;
+  height: 26px;
+  min-width: 0;
+  padding: 0 var(--sp-3);
+  border: 1px solid var(--border);
+  background: var(--card);
+  color: var(--muted-foreground);
+  font-size: 0.75rem;
+  font-variant-numeric: tabular-nums;
+}
+.layer-recruiter .r-sec-title {
+  order: 1;
+}
+.layer-recruiter .r-sec-line {
+  order: 2;
+  background: linear-gradient(90deg, var(--border), transparent);
+}
+
+/* ── 8. Cards: hairline border, soft top highlight, glow on hover ───────── */
+.layer-recruiter .r-award-card,
+.layer-recruiter .r-svc-card,
+.layer-recruiter .r-skill-cat,
+.layer-recruiter .r-cert-card,
+.layer-recruiter .r-sys-card,
+.layer-recruiter .r-process-step,
+.layer-recruiter .r-trust-item,
+.layer-recruiter .pj-card {
+  position: relative;
+  border: 1px solid var(--border);
+  border-radius: var(--r-lg);
+  background:
+    linear-gradient(180deg, color-mix(in srgb, var(--foreground) 3.5%, transparent), transparent 40%),
+    var(--card);
+  box-shadow: var(--shadow-sm);
+}
+.layer-recruiter .r-svc-card:hover,
+.layer-recruiter .r-skill-cat:hover,
+.layer-recruiter .r-cert-card:hover,
+.layer-recruiter .pj-card:hover {
+  border-color: color-mix(in srgb, var(--primary) 45%, var(--border));
+  box-shadow: var(--shadow-md), 0 0 0 1px color-mix(in srgb, var(--primary) 12%, transparent);
+}
+.layer-recruiter .r-svc-ico,
+.layer-recruiter .r-skill-ico,
+.layer-recruiter .r-award-icon {
+  border: 1px solid color-mix(in srgb, var(--primary) 25%, var(--border));
+  border-radius: var(--r-md);
+  background: var(--accent-soft);
+}
+.layer-recruiter .r-process-num {
+  border: 1px solid color-mix(in srgb, var(--primary) 25%, var(--border));
+}
+
+/* ── 9. Projects: featured first card, cleaner filters ──────────────────── */
+.layer-recruiter .pj-grid {
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: var(--sp-5);
+}
+@media (min-width: 900px) {
+  .layer-recruiter .pj-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .layer-recruiter .pj-item:first-child {
+    grid-column: span 2;
+  }
+  .layer-recruiter .pj-item:first-child .pj-card-media {
+    aspect-ratio: 16 / 8;
+  }
+  .layer-recruiter .pj-item:first-child .pj-card-title {
+    font-size: 1.5rem;
+  }
+}
+.layer-recruiter .pj-filters {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  padding: 4px;
+  border: 1px solid var(--border);
+  border-radius: var(--r-lg);
+  background: var(--muted);
+}
+.layer-recruiter .pj-filter {
+  min-height: 36px;
+  padding: 0 var(--sp-4);
+  border: 0;
+  border-radius: var(--r-md);
+  background: transparent;
+  color: var(--muted-foreground);
+  font-size: 0.875rem;
+  font-weight: 500;
+}
+.layer-recruiter .pj-filter:hover {
+  color: var(--foreground);
+}
+.layer-recruiter .pj-filter[aria-pressed="true"] {
+  background: var(--card);
+  color: var(--foreground);
+  box-shadow: var(--shadow-sm), 0 0 0 1px var(--border);
+}
+.layer-recruiter .pj-card {
+  overflow: hidden;
+}
+.layer-recruiter .pj-card:hover {
+  transform: translateY(-3px);
+}
+.layer-recruiter .pj-card-media {
+  border-bottom: 1px solid var(--border);
+}
+.layer-recruiter .pj-card-title {
+  font-family: var(--font-ui);
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+.layer-recruiter .pj-card-text {
+  color: var(--muted-foreground);
+}
+.layer-recruiter .pj-tags span,
+.layer-recruiter .r-exp-tag,
+.layer-recruiter .r-chip,
+.layer-recruiter .r-tool-pill {
+  border: 1px solid var(--border);
+  border-radius: var(--r-sm);
+  background: var(--muted);
+  color: var(--muted-foreground);
+  font-weight: 500;
+}
+.layer-recruiter .pj-more {
+  color: var(--primary);
+  font-weight: 600;
+}
+
+/* ── 10. Experience timeline: rail with dots ────────────────────────────── */
+.layer-recruiter .r-timeline {
+  position: relative;
+  grid-template-columns: 180px minmax(0, 1fr);
+  padding: var(--sp-6) 0 var(--sp-6) var(--sp-6);
+  border-top: 0;
+  border-left: 1px solid var(--border);
+}
+.layer-recruiter .r-timeline::before {
+  content: "";
+  position: absolute;
+  top: calc(var(--sp-6) + 6px);
+  left: -5px;
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: var(--primary);
+  box-shadow: 0 0 0 4px var(--background), 0 0 14px var(--glow);
+}
+.layer-recruiter .r-timeline:first-of-type {
+  padding-top: var(--sp-6);
+}
+.layer-recruiter .r-exp-co {
+  color: var(--primary);
+}
+@media (max-width: 900px) {
+  .layer-recruiter .r-timeline {
+    grid-template-columns: 1fr;
+    padding-left: var(--sp-5);
+  }
+}
+
+/* ── 11. Contact form: shadcn inputs ────────────────────────────────────── */
+.layer-recruiter #r-contact-form {
+  border-radius: var(--r-xl);
+  background:
+    linear-gradient(180deg, color-mix(in srgb, var(--foreground) 3.5%, transparent), transparent 40%),
+    var(--card);
+}
+.layer-recruiter .cf-input {
+  min-height: 44px;
+  border: 1px solid var(--input);
+  border-radius: var(--r-md);
+  background: transparent;
+  font-size: 0.9375rem;
+}
+.layer-recruiter .cf-input:focus {
+  border-color: var(--ring);
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--ring) 28%, transparent);
+}
+.layer-recruiter .cf-label {
+  font-weight: 500;
+}
+.layer-recruiter .r-contact-link {
+  min-height: 44px;
+  border-radius: var(--r-md);
+  background: color-mix(in srgb, var(--card) 70%, transparent);
+  font-weight: 500;
+}
+.layer-recruiter .r-contact-link:hover {
+  border-color: var(--border-strong);
+  background: var(--muted);
+}
+
+/* ── 12. Focus, selection, motion ───────────────────────────────────────── */
+.layer-recruiter :focus-visible {
+  outline: 2px solid var(--ring);
+  outline-offset: 2px;
+}
+.layer-recruiter ::selection {
+  background: color-mix(in srgb, var(--primary) 35%, transparent);
+  color: var(--foreground);
+}
+@media (max-width: 900px) {
+  .layer-recruiter .r-nav {
+    top: 8px;
+    width: calc(100% - 16px);
+  }
+  .layer-recruiter .r-hero {
+    padding-top: 112px;
+  }
+  .layer-recruiter .r-hero-right {
+    width: 132px;
+    border-radius: var(--r-lg);
+  }
+}
+@media (max-width: 640px) {
+  .layer-recruiter .pj-filters {
+    display: flex;
+    width: 100%;
+  }
+  .layer-recruiter .pj-filter {
+    flex: 1 1 auto;
+    padding: 0 var(--sp-3);
+  }
+}
+
+/* Live local time next to "Based in" (reference: shahrozahmad.com, apoorvgupta.com) */
+.layer-recruiter .r-local-time {
+  margin-left: 4px;
+  color: var(--muted-foreground);
+  font: 500 0.8125rem var(--font-ui);
+  font-variant-numeric: tabular-nums;
+}

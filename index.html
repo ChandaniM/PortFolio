@@ -36,10 +36,12 @@
     href="./favicon-16x16.png"
     />
     <link
-    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600;1,700&display=swap"
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600;1,700&family=Instrument+Serif:ital@0;1&display=swap"
     rel="stylesheet"
     />
     <link rel="stylesheet" href="CSS/style.css">
+    <link rel="stylesheet" href="CSS/design-system.css">
+    <link rel="stylesheet" href="CSS/shadcn-theme.css">
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
@@ -164,105 +166,37 @@
       <section class="r-hero">
         <div class="r-hero-left">
           <div class="r-hero-badge" id="rBadge">
-            <span id="rBadgeText">Open to freelance and full-time work</span>
+            <span class="r-hero-dot" aria-hidden="true"></span>
+            <span id="rBadgeText">Open to freelance projects and full-time roles</span>
           </div>
-          <h1 class="r-hero-name">
-            <span class="line1">Chandani</span>
-            <span class="line2 glitch" data-text="Mourya.">Mourya</span>
-          </h1>
-          <p class="r-hero-title">
-            Software Engineer · Frontend Developer | Angular · React · Node.js
-            <!-- MEAN Stack Developer · React Developer -->
-          </p>
-          <div class="r-hero-exp">
-            <span class="num" id="total-experience">4+</span>
-            <span class="label">Professional Experience</span>
-          </div>
+          <h1 class="r-hero-name">Chandani Mourya</h1>
+          <p class="r-hero-title">Software engineer and frontend developer</p>
           <p class="r-hero-desc">
-           <!-- Hey! I'm Chandani Mourya, a Software Engineer with 4+ years of experience building responsive web applications across real estate, fintech, compliance and verification, and document management. I've worked with teams and projects at Bureau Veritas, Manazil, M-Files, FYXNT, and IDfy, primarily using Angular and React, while also working with Node.js, databases, and DevOps. I enjoy turning ideas into scalable, user friendly products and understanding how things work beyond the frontend. -->
-
-            Focused on building high-scale, responsive web applications using Angular and React.
-            I leverage System Design principles to create modular UI components and efficient 
-            data-fetching strategies that reduce latency and improve developer velocity.
-            <!-- A Software Engineer specializing in scalable front-end solutions. 
-            Building modular, maintainable UI with
-            Angular & React - focused on performance, responsive design, and
-            user experience that truly impacts outcomes. -->
+            I build fast, easy-to-use websites and web apps with Angular, React and Node.js,
+            for companies, small businesses and my own products.
           </p>
           <div class="r-hero-actions">
-            <a href="#r-contact" class="r-btn-primary">Let's Work Together →</a>
-            <!-- Replace REPLACE_WITH_YOUR_FILE_ID with the ID from your Google Drive share link. -->
+            <a href="#r-contact" class="r-btn-primary">Let's work together</a>
+            <a href="#r-projects" class="r-btn-ghost">See my projects</a>
             <a
               href="https://drive.google.com/file/d/17G0ePOmaJe_RM-k91b8urmJSq9ywe5pi/view?usp=sharing"
-              class="r-btn-ghost r-resume-btn"
+              class="r-btn-link r-resume-btn"
               target="_blank"
               rel="noopener noreferrer"
             >
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
-                <path d="M14 3h7v7"/>
-                <path d="M10 14 21 3"/>
-                <path d="M21 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5"/>
-              </svg>
-              View Resume
+              View resume
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg>
+              <span class="r-sr-only"> (opens in a new tab)</span>
             </a>
-            <button
-              class="r-btn-ghost"
-              onclick="document.querySelector('#r-skills').scrollIntoView({behavior:'smooth'})"
-            >
-              View My Stack
-              <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
-                <path
-                  d="M3 8h10M9 4l4 4-4 4"
-                  stroke="currentColor"
-                  stroke-width="1.5"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                />
-              </svg>
-            </button>
           </div>
+          <dl class="r-hero-facts">
+            <div><dt>Experience</dt><dd><span id="total-experience">4+</span> years</dd></div>
+            <div><dt>Projects</dt><dd>8 in my portfolio</dd></div>
+            <div><dt>Based in</dt><dd>Mumbai <span class="r-local-time" id="rLocalTime" aria-label="Local time in Mumbai"></span></dd></div>
+          </dl>
         </div>
-
-        <!-- PROFILE CARD (Image 1 style) -->
         <div class="r-hero-right">
-          <img src="./illustration/my_profile_.png" alt="Illustration of Chandani Mourya working on a laptop" style="width: 100%; height: 100%; object-fit: cover;">
-          <!-- <div class="r-profile-card">
-            <div class="r-avatar">
-            </div>
-            <div class="r-profile-name" style="padding-bottom:16px;">Chandani Mourya</div>
-            <div class="r-profile-tags">
-              <span class="r-ptag">Angular</span>
-              <span class="r-ptag">React</span>
-              <span class="r-ptag">TypeScript</span>
-              <span class="r-ptag">Node.js</span>
-              <span class="r-ptag">MongoDB</span>
-              <span class="r-ptag">Responsive Design</span>
-            </div>
-            <div class="r-profile-info">
-              <div class="r-prow">
-                <span class="ico">
-                  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-linkedin-icon lucide-linkedin"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg>
-                  </span
-                ><a href="https://www.linkedin.com/in/chandani-mourya-dev/" target="_blank" rel="noopener noreferrer">https://www.linkedin.com/in/chandani-mourya-dev/</a
-                >
-              </div>
-              <div class="r-prow">
-                <span class="ico">
-                  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-github-icon lucide-github"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>  
-                </span
-                ><a href="https://github.com/ChandaniM" target="_blank" rel="noopener noreferrer">https://github.com/ChandaniM</a>
-              </div>
-              <div class="r-prow">
-                <span class="ico"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-map-pin-icon lucide-map-pin"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg></span><span>India · Open to Remote | Hybrid | On-site</span>
-              </div>
-              <div class="r-prow">
-                <div class="r-avail-wrap">
-                  <span class="r-avail-dot"></span>
-                  <span class="r-avail-text">Actively looking</span>
-                </div>
-              </div>
-            </div>
-          </div> -->
+          <img src="./illustration/my_profile_.png" alt="Illustration of Chandani Mourya working on a laptop" width="1024" height="1024" />
         </div>
       </section>
 
@@ -275,82 +209,63 @@
         </div>
         <div class="r-about-grid">
           <div class="r-about-text reveal">
-            <p>
-              I'm a software engineer with
+            <p class="r-about-lead">
+              I'm a software engineer from Mumbai with
               <strong><span id="total-experience-full-value"></span> of experience</strong>,
-              mostly working in frontend development. I'm from Mumbai, a city that
-              never sleeps. There's always traffic, noise, people rushing somewhere,
-              and a little chaos everywhere. Somehow, in the middle of all that,
-              you learn to keep moving. My journey in tech has been a little like
-              that too.
+              mostly in frontend development. I love turning an idea into something
+              people can see, click and use.
             </p>
-            <p>
-              I've always loved sketching. I enjoy taking something that exists in
-              my head and turning it into something I can actually see. That's what
-              naturally pulled me toward frontend development. I loved taking an
-              idea, turning it into an interface, and seeing a real person interact
-              with it. Over the years, I've worked with Angular, React, and Svelte,
-              along with responsive design, performance, testing, and UX.
-            </p>
-            <p>
-              But I've always been curious about what happens beyond the screen. I
-              started exploring backend development with Node.js and Express,
-              learned about SQL and NoSQL databases, and eventually found myself
-              getting interested in DevOps. I started asking questions like, “How
-              does this application actually reach the user?” and “What happens
-              when the traffic increases or a server goes down?” That curiosity
-              made me want to understand the whole journey of an application, not
-              just the part I could see.
-            </p>
-            <p>
-              I've also worked as a freelancer, where I get to start with someone's
-              idea, understand what they actually need, create a demo, and then
-              build the product with them step by step. That experience taught me
-              that development is not just about writing code. It's also about
-              listening, understanding, communicating, and turning someone's idea
-              into something real.
-            </p>
-            <p>
-              Frontend is still where I feel most at home, but I don't want to
-              limit myself to just one part of technology. I enjoy building things,
-              exploring how they work, and learning what happens behind the scenes.
-            </p>
-            <p>
-              I think that curiosity is what brought me into tech, and it's
-              probably what will keep me exploring it for a long time.
-            </p>
-            <p>
-              Feel free to reach out on
+            <div class="r-about-blocks">
+              <div class="r-about-block">
+                <h3>What I do</h3>
+                <p>
+                  I build interfaces with Angular, React and Svelte, with a focus on
+                  responsive design, performance, testing and a smooth user experience.
+                  It started with sketching: I still enjoy taking what's in my head
+                  and making it real on screen.
+                </p>
+              </div>
+              <div class="r-about-block">
+                <h3>Beyond the screen</h3>
+                <p>
+                  I wanted to know what happens after a click, so I learned Node.js and
+                  Express, SQL and NoSQL databases, and DevOps. How does an app reach its
+                  users? What happens when traffic spikes or a server goes down? I like
+                  understanding the whole journey.
+                </p>
+              </div>
+              <div class="r-about-block">
+                <h3>How I work with clients</h3>
+                <p>
+                  As a freelancer I start with someone's idea, find out what they really
+                  need, show a demo, and then build it with them step by step. Good
+                  software is as much about listening and clear communication as code.
+                </p>
+              </div>
+            </div>
+            <p class="r-about-close">
+              Frontend is still home, but curiosity keeps me exploring. Say hello on
               <a
                 class="r-about-inline-link"
                 href="https://www.linkedin.com/in/chandani-mourya-dev/"
                 target="_blank"
                 rel="noopener noreferrer"
-              >LinkedIn</a>. Always happy to talk code, solve interesting problems,
-              learn something new, or just swap notes over coffee.
+              >LinkedIn</a>: I'm always happy to talk code, solve interesting problems
+              or swap notes over coffee.
             </p>
           </div>
-          <div class="reveal reveal-delay-2">
+          <aside class="reveal reveal-delay-2" aria-label="Highlight">
             <div class="r-award-card">
-              <div class="r-award-icon"><svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-award-icon lucide-award"><path d="m15.477 12.89 1.515 8.526a.5.5 0 0 1-.81.47l-3.58-2.687a1 1 0 0 0-1.197 0l-3.586 2.686a.5.5 0 0 1-.81-.469l1.514-8.526"/><circle cx="12" cy="8" r="6"/></svg></div>
-              <div class="r-award-title">Hackathon Winner</div>
-              <div class="r-award-sub">
-                Flair Labs Hackathon 2023 - Team Clippers
-              </div>
+              <div class="r-award-icon"><svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15.477 12.89 1.515 8.526a.5.5 0 0 1-.81.47l-3.58-2.687a1 1 0 0 0-1.197 0l-3.586 2.686a.5.5 0 0 1-.81-.469l1.514-8.526"/><circle cx="12" cy="8" r="6"/></svg></div>
+              <div class="r-award-title">Hackathon winner</div>
+              <div class="r-award-sub">Flair Labs Hackathon 2023, Team Clippers</div>
               <div class="r-award-desc">
-                Contributed as the Front-End Developer for Team Clippers.
-                delivering an award-winning solution under tight deadlines.
-                Built production-ready user interfaces rapidly while maintaining high standards for code quality, performance, and user experience.
-                Developed and enhanced data-driven dashboards by integrating query-based datasets with Grafana visualizations.
-                Enabled real-time monitoring and actionable insights through well-structured dashboard design and optimized data presentation.
-                <!-- Contributed as the front-end developer for Team Clippers,
-                delivering an award-winning solution under tight deadlines.
-                Demonstrated ability to build production-ready interfaces
-                rapidly while maintaining code quality and UX standards.
-                I have worked on dashboard which is made query and Grafana. -->
+                Front-end developer on the winning team. Built production-ready screens
+                under tight deadlines, and data-driven Grafana dashboards that gave the
+                team real-time monitoring and clear insights.
               </div>
             </div>
-          </div>
+          </aside>
         </div>
       </section>
 
@@ -380,6 +295,7 @@
               <li>Works on mobile, tablet and desktop</li>
               <li>Contact forms, WhatsApp &amp; Google Maps</li>
               <li>Basic SEO so customers can find you</li>
+              <li>Live example: <a href="https://mouryahospitality.netlify.app/" target="_blank" rel="noopener noreferrer">Mourya Hospitality ↗</a></li>
             </ul>
           </article>
           <article class="r-svc-card">
@@ -392,7 +308,7 @@
               <li>Product catalogue, search &amp; filters</li>
               <li>Cart, wishlist and checkout flow</li>
               <li>Admin panel to manage products &amp; stock</li>
-              <li>Live example: <a href="https://upharthegiftshop.netlify.app/" target="_blank" rel="noopener noreferrer">Uphar Gift Shop ↗</a></li>
+              <li>Example: <a href="projects/uphar-gift-shop.html">Uphar Gift Shop case study</a></li>
             </ul>
           </article>
           <article class="r-svc-card">
@@ -1421,5 +1337,19 @@
     </div>
     <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
     <script src="./script.js"></script>
+    <script>
+      // Live Mumbai time in the hero (updates every 30s)
+      (function () {
+        var el = document.getElementById("rLocalTime");
+        if (!el) return;
+        function tick() {
+          el.textContent = "· " + new Date().toLocaleTimeString("en-IN", {
+            hour: "numeric", minute: "2-digit", timeZone: "Asia/Kolkata", hour12: true
+          }).toUpperCase() + " IST";
+        }
+        tick();
+        setInterval(tick, 30000);
+      })();
+    </script>
   </body>
 </html>

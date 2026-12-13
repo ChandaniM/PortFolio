@@ -55,6 +55,7 @@ initializeProjectDetails();
 const rCursor = document.getElementById("rCursor");
 document.addEventListener("mousemove", (e) => {
   if (!rCursor) return;
+  rCursor.classList.add("is-active");
   rCursor.style.left = e.clientX + "px";
   rCursor.style.top = e.clientY + "px";
 });
@@ -1088,7 +1089,6 @@ function calculateExperience(dateString, format = "short") {
     years--;
     months += 12;
   }
-  console.log(years, months);
 
   const decimal = `${years}.${String(months).padStart(2, "0")}`;
 
@@ -1101,6 +1101,9 @@ function calculateExperience(dateString, format = "short") {
 
     case "decimalPlus":
       return decimal + "+";
+
+    case "plus":
+      return `${years}+`;
 
     case "short":
       return `${years}yr ${months}mon`;
@@ -1545,7 +1548,7 @@ function setupContactForm() {
   );
   document.getElementById("total-experience").textContent = calculateExperience(
     "2022-08-22",
-    "short",
+    "plus",
   );
   let savedTheme = "dark";
   try {
@@ -1593,3 +1596,32 @@ function setupContactForm() {
     });
   });
 })();
+
+// ══════════════════════════════════════
+//  NAV: highlight the section on screen
+// ══════════════════════════════════════
+(function initNavSpy() {
+  const links = [...document.querySelectorAll(".r-nav-links a[href^='#']")];
+  const sections = links.map((a) => document.querySelector(a.getAttribute("href"))).filter(Boolean);
+  if (!sections.length || !("IntersectionObserver" in window)) return;
+  const observer = new IntersectionObserver(
+    (entries) => {
+      entries.forEach((entry) => {
+        if (!entry.isIntersecting) return;
+        links.forEach((a) =>
+          a.setAttribute("aria-current", String(a.getAttribute("href") === `#${entry.target.id}`)),
+        );
+      });
+    },
+    { rootMargin: "-45% 0px -50% 0px" },
+  );
+  sections.forEach((section) => observer.observe(section));
+  // Back at the top: no section is current.
+  const hero = document.querySelector(".r-hero");
+  if (hero) {
+    new IntersectionObserver(([entry]) => {
+      if (entry.isIntersecting) links.forEach((a) => a.setAttribute("aria-current", "false"));
+    }, { rootMargin: "-45% 0px -50% 0px" }).observe(hero);
+  }
+})();
+
