@@ -6,7 +6,7 @@
 <title>Chandani Mourya | Software Engineer &amp; Frontend Developer</title>
 <meta name="description" content="Chandani Mourya is a Mumbai-based software engineer with 4+ years of experience in Angular, React and Node.js: enterprise applications, performance and full-stack projects. Available for full-time roles and freelance projects." />
 <meta name="robots" content="index, follow" />
-<meta name="theme-color" content="#f4efe4" />
+<meta name="theme-color" content="#f3f1ed" />
 <link rel="canonical" href="https://chandanimourya.netlify.app/" />
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://chandanimourya.netlify.app/" />
@@ -28,15 +28,13 @@
 <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400;1,9..144,600&display=swap" rel="stylesheet" />
 <style>
 :root{--serif:"Fraunces",Georgia,serif;--sans:"DM Sans",system-ui,-apple-system,"Segoe UI",sans-serif;--mono:"DM Mono",ui-monospace,Menlo,monospace}
-[data-theme="light"]{--paper:#f4efe4;--paper2:#ebe5d6;--ink:#17233f;--soft:#4d5671;--faint:#5f6578;--rule:rgba(23,35,63,.16);--tomato:#e4492b;--mark:#ffd84d;--card:#fbf8f0;--row:rgba(23,35,63,.05);--btn:#4736fe;--btn-d:#3626dc;--btn-soft:#e6e3f7;--btn-soft-d:#d8d4f2;color-scheme:light}
-[data-theme="dark"]{--paper:#0c0b0a;--paper2:#181613;--ink:#f1ead9;--soft:#b9b4a8;--faint:#9b968a;--rule:rgba(241,234,217,.16);--tomato:#ff7a59;--mark:#6b5a12;--card:#151311;--row:rgba(241,234,217,.06);--btn:#6a5bff;--btn-d:#7d70ff;--btn-soft:rgba(241,234,217,.12);--btn-soft-d:rgba(241,234,217,.2);color-scheme:dark}
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+[data-theme="light"]{--paper:#f3f1ed;--paper2:#e9e5dc;--ink:#2c2621;--soft:#70665c;--faint:#70665c;--rule:#c7c2b8;--tomato:#533d2d;--mark:#e9e5dc;--card:#f0ede6;--row:#ebe7de;--btn:#533d2d;--btn-d:#3f2d20;--btn-fg:#f5f4ef;--btn-soft:#f0ede6;--btn-soft-d:#e6e1d7;color-scheme:light}
+[data-theme="dark"]{--paper:#231f1a;--paper2:#2f2a23;--ink:#e7e3da;--soft:#a39c8f;--faint:#a39c8f;--rule:#464039;--tomato:#e0ddd1;--mark:#2f2a23;--card:#29241e;--row:#2d2822;--btn:#e0ddd1;--btn-d:#f2efe6;--btn-fg:#2c2621;--btn-soft:#29241e;--btn-soft-d:#352f27;color-scheme:dark}html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
 body{background:var(--paper);color:var(--ink);font:400 16px/1.65 var(--sans);-webkit-font-smoothing:antialiased;transition:background .3s,color .3s}
 a{color:inherit;text-decoration:none}
 img{display:block;max-width:100%}
 ul,ol{list-style:none}
-::selection{background:var(--tomato);color:#fff}
+::selection{background:var(--tomato);color:var(--paper)}
 :focus-visible{outline:2px solid var(--tomato);outline-offset:3px;border-radius:4px}
 .skip{position:absolute;left:12px;top:-60px;z-index:100;padding:10px 16px;background:var(--ink);color:var(--paper);border-radius:8px;font-weight:700}
 .skip:focus{top:12px}
@@ -46,13 +44,13 @@ section{margin-top:clamp(52px,8vw,76px);scroll-margin-top:24px}
 .mono{font:400 12.5px var(--mono);letter-spacing:.02em}
 
 /* section heading: small pill, title, one-line subtitle */
-.eyebrow{display:inline-block;padding:2px 11px;border-radius:7px;background:var(--ink);color:var(--paper);font:500 12px var(--mono);letter-spacing:.04em}
+.eyebrow{display:inline-block;padding:2px 11px;border-radius:7px;background:var(--btn);color:var(--btn-fg);font:500 12px var(--mono);letter-spacing:.04em}
 h2{font:600 clamp(1.6rem,4.4vw,2.1rem)/1.15 var(--serif);letter-spacing:-.025em;margin:10px 0 6px}
 .sub{color:var(--soft);margin-bottom:20px;max-width:34em}
 
 /* top bar */
 .bar{display:flex;align-items:center;justify-content:space-between;padding:18px 0}
-.mono-logo{display:grid;place-items:center;width:34px;height:34px;border:1.5px solid var(--ink);border-radius:9px;background:var(--tomato);color:#fff;font:italic 600 17px var(--serif);box-shadow:2px 2px 0 var(--ink);transform:rotate(-4deg);transition:transform .2s}
+.mono-logo{display:grid;place-items:center;width:34px;height:34px;border:1.5px solid var(--ink);border-radius:9px;background:var(--tomato);color:var(--paper);font:italic 600 17px var(--serif);box-shadow:2px 2px 0 var(--ink);transform:rotate(-4deg);transition:transform .2s}
 .mono-logo:hover{transform:rotate(0)}
 .links{display:flex;gap:18px;font-size:14.5px;font-weight:500;color:var(--soft)}
 .links a{position:relative;padding:4px 0}
@@ -78,15 +76,15 @@ h1 em svg path{stroke:var(--tomato);stroke-width:5;fill:none;stroke-linecap:roun
 .ul:hover{text-decoration-color:var(--ink)}
 .cta{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;margin-top:26px}
 /* buttons: flat indigo pills, no border or shadow */
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:52px;padding:0 28px;border:0;border-radius:999px;background:var(--btn);color:#fff;font:600 15.5px var(--sans);transition:background .2s,transform .15s,color .2s;cursor:pointer}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:52px;padding:0 28px;border:1px solid transparent;border-radius:999px;background:var(--btn);color:var(--btn-fg);font:600 15.5px var(--sans);transition:background .2s,transform .15s,color .2s;cursor:pointer}
 .btn:hover{background:var(--btn-d)}
 .btn:active{transform:scale(.97)}
 .btn:focus-visible{outline:3px solid color-mix(in srgb,var(--btn) 45%,transparent);outline-offset:3px}
-.btn.alt{background:var(--btn-soft);color:var(--ink)}
+.btn.alt{background:var(--btn-soft);color:var(--ink);border-color:var(--rule)}
 .btn.alt:hover{background:var(--btn-soft-d)}
 .btn[disabled]{opacity:.6;cursor:wait}
-.sm{min-height:36px;padding:0 16px;font-size:13.5px;font-weight:600;background:var(--btn-soft);color:var(--ink)}
-.sm:hover{background:var(--btn);color:#fff}
+.sm{min-height:36px;padding:0 16px;font-size:13.5px;font-weight:600;background:var(--btn-soft);color:var(--ink);border-color:var(--rule)}
+.sm:hover{background:var(--btn);color:var(--btn-fg)}
 .story p{color:var(--soft);font-size:1.05rem}
 .story p+p{margin-top:14px}
 .story b{color:var(--ink);font-weight:500}
@@ -118,7 +116,7 @@ details.more li b{color:var(--ink);font-weight:700}
 
 /* skills */
 .chips{display:flex;flex-wrap:wrap;gap:7px}
-.chips li{padding:4px 11px;border-radius:7px;background:var(--ink);color:var(--paper);font:500 12.5px var(--sans);transition:transform .15s}
+.chips li{padding:4px 11px;border-radius:7px;background:var(--btn);color:var(--btn-fg);font:500 12.5px var(--sans);transition:transform .15s}
 .chips li:hover{transform:translateY(-2px)}
 .group{margin-bottom:14px}
 .group h3{font:500 12.5px var(--mono);letter-spacing:.05em;text-transform:uppercase;color:var(--faint);margin-bottom:7px}
@@ -191,7 +189,7 @@ details.more li b{color:var(--ink);font-weight:700}
 .frow{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
 .alt-mail{margin-top:16px;color:var(--soft);font-size:14.5px;display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px}
 .copy{background:var(--btn-soft);border:0;border-radius:999px;padding:4px 14px;color:var(--ink);font:600 13px var(--sans);cursor:pointer;transition:background .2s,color .2s}
-.copy:hover{background:var(--btn);color:#fff}
+.copy:hover{background:var(--btn);color:var(--btn-fg)}
 footer{margin-top:60px;color:var(--faint)}
 footer .wrap{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;padding-top:16px;border-top:1.5px solid var(--ink)}
 .band{height:12px;background:var(--tomato);margin-top:28px}
@@ -203,7 +201,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;
 .dock a.on::before{content:"";position:absolute;bottom:2px;left:50%;width:5px;height:5px;margin-left:-2.5px;border-radius:50%;background:var(--tomato)}
 .dock i{width:1.5px;height:22px;background:var(--rule);margin:0 4px}
 .dock [data-tip]:hover::after{content:attr(data-tip);position:absolute;bottom:50px;left:50%;transform:translateX(-50%);padding:4px 9px;border-radius:7px;background:var(--ink);color:var(--paper);font:500 12px var(--sans);white-space:nowrap;pointer-events:none}
-.toast{position:fixed;left:50%;bottom:84px;transform:translate(-50%,12px);padding:9px 16px;border:1.5px solid var(--ink);border-radius:10px;background:var(--mark);color:#17233f;font:700 14px var(--sans);box-shadow:3px 3px 0 var(--ink);opacity:0;pointer-events:none;transition:.25s;z-index:50}
+.toast{position:fixed;left:50%;bottom:84px;transform:translate(-50%,12px);padding:9px 16px;border:1.5px solid var(--ink);border-radius:10px;background:var(--ink);color:var(--paper);font:700 14px var(--sans);box-shadow:3px 3px 0 var(--ink);opacity:0;pointer-events:none;transition:.25s;z-index:50}
 .toast.show{opacity:1;transform:translate(-50%,0)}
 
 .js .rv{opacity:0;transform:translateY(10px);transition:opacity .55s,transform .55s}
@@ -404,10 +402,10 @@ footer .wrap{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;
   tick();setInterval(tick,30000);
   var root=document.documentElement;
   function toast(t){var el=$('#toast');el.textContent=t;el.classList.add('show');setTimeout(function(){el.classList.remove('show')},1800)}
-  $('#theme').onclick=function(){var t=root.dataset.theme==='dark'?'light':'dark';root.dataset.theme=t;try{localStorage.setItem('theme-v3',t)}catch(e){}var m=$('meta[name=theme-color]');if(m)m.content=t==='dark'?'#0c0b0a':'#f4efe4'};
+  $('#theme').onclick=function(){var t=root.dataset.theme==='dark'?'light':'dark';root.dataset.theme=t;try{localStorage.setItem('theme-v3',t)}catch(e){}var m=$('meta[name=theme-color]');if(m)m.content=t==='dark'?'#231f1a':'#f3f1ed'};
   $('#copy').onclick=function(){if(navigator.clipboard)navigator.clipboard.writeText('chandani.mourya.dev@gmail.com').then(function(){toast('Email copied')},function(){toast('Press Ctrl+C to copy')});else toast('Press Ctrl+C to copy')};
 
-  var wire='<svg class="wire" viewBox="0 0 320 200" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="304" height="26" rx="4"/><circle cx="24" cy="21" r="5"/><path d="M200 21h28M240 21h28M278 21h22"/><rect x="8" y="46" width="190" height="86" rx="4"/><path d="M22 66h110M22 82h150M22 98h90"/><rect x="22" y="110" width="52" height="14" rx="7" stroke="#e4492b"/><rect x="210" y="46" width="102" height="86" rx="4"/><path d="M222 100l22-24 18 16 14-10 24 22" stroke="#e4492b"/><rect x="8" y="144" width="96" height="48" rx="4"/><rect x="112" y="144" width="96" height="48" rx="4"/><rect x="216" y="144" width="96" height="48" rx="4"/></svg>';
+  var wire='<svg class="wire" viewBox="0 0 320 200" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="304" height="26" rx="4"/><circle cx="24" cy="21" r="5"/><path d="M200 21h28M240 21h28M278 21h22"/><rect x="8" y="46" width="190" height="86" rx="4"/><path d="M22 66h110M22 82h150M22 98h90"/><rect x="22" y="110" width="52" height="14" rx="7" style="stroke:var(--tomato)"/><rect x="210" y="46" width="102" height="86" rx="4"/><path d="M222 100l22-24 18 16 14-10 24 22" style="stroke:var(--tomato)"/><rect x="8" y="144" width="96" height="48" rx="4"/><rect x="112" y="144" width="96" height="48" rx="4"/><rect x="216" y="144" width="96" height="48" rx="4"/></svg>';
   var P=[
    {t:'Mourya Hospitality Catering',k:'Client · live',live:1,c:'client',img:'media/demos/catering.jpg',p:'Live website for a Mumbai caterer: menus, gallery and event booking, with a CMS the owner edits.',s:['Angular','Sanity','Express'],a:[['Website','https://mouryahospitality.netlify.app/'],['Details','projects/mourya-hospitality-catering.html']]},
    {t:'Medical Report Explainer',k:'My project',c:'mine',img:'media/demos/medical-report-explainer.jpg',p:'Explains lab reports in plain words, using only a trusted medical library. 326 tests.',s:['React','Node.js','AI'],a:[['Details','projects/medical-report-explainer.html'],['Source','https://github.com/ChandaniM/MedicalReportExplainer']]},
