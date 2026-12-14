@@ -9,20 +9,20 @@
 *,*::before,*::after{box-sizing:border-box}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--paper);color:var(--ink);font:400 17px/1.7 var(--sans);-webkit-font-smoothing:antialiased;transition:background .3s,color .3s;
-  background-image:radial-gradient(var(--rule) 1px,transparent 1.2px);background-size:26px 26px;background-attachment:fixed}
+  }
 a{color:inherit;text-decoration:none}
 img,video{display:block;max-width:100%}
 ul,ol{list-style:none;margin:0;padding:0}
 h1,h2,h3,p{margin:0}
 ::selection{background:var(--tomato);color:#fff}
-:focus-visible{outline:2px dashed var(--tomato);outline-offset:4px}
+:focus-visible{outline:2px solid var(--tomato);outline-offset:4px}
 .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 .skip-link{position:absolute;left:12px;top:-60px;z-index:100;padding:10px 16px;background:var(--ink);color:var(--paper);border-radius:8px;font-weight:700}
 .skip-link:focus{top:12px}
 .pj-ic{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
 
 /* top bar: "tracing paper" */
-.pp-top{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--paper) 62%,transparent);backdrop-filter:blur(14px) saturate(140%);-webkit-backdrop-filter:blur(14px) saturate(140%);border-bottom:2px dotted var(--ink)}
+.pp-top{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--paper) 62%,transparent);backdrop-filter:blur(14px) saturate(140%);-webkit-backdrop-filter:blur(14px) saturate(140%);border-bottom:1.5px solid var(--ink)}
 .pp-top-in{display:flex;align-items:center;justify-content:space-between;gap:16px;width:min(100% - 40px,1080px);height:60px;margin-inline:auto}
 .pp-back{display:inline-flex;align-items:center;gap:8px;font-size:15px;color:var(--soft)}
 .pp-back:hover{color:var(--ink)}
@@ -39,7 +39,7 @@ h1,h2,h3,p{margin:0}
 .pj-badge--mine{background:var(--tomato);border-color:var(--ink);color:#fff}
 .pj-badge--client{background:var(--mark);color:#17233f}
 .pj-badge--ai{background:var(--ink);color:var(--paper)}
-.pj-status{border-style:dashed;color:var(--soft)}
+.pj-status{border-style:solid;color:var(--soft)}
 .pj-status--live{color:var(--ink)}
 .pj-dot{width:8px;height:8px;border-radius:50%;background:var(--ok);box-shadow:0 0 0 3px color-mix(in srgb,var(--ok) 28%,transparent)}
 .pp-hero h1{font:600 clamp(2.4rem,7vw,4.4rem)/1.03 var(--serif);letter-spacing:-.03em;font-variation-settings:"opsz" 144}
@@ -66,7 +66,7 @@ h1,h2,h3,p{margin:0}
 /* sections */
 .pp-section{margin-top:clamp(48px,7vw,84px)}
 .pp-section h2{display:flex;align-items:center;gap:14px;margin-bottom:24px;font:600 clamp(1.7rem,3.6vw,2.3rem)/1.1 var(--serif);letter-spacing:-.025em}
-.pp-section h2::after{content:"";flex:1;border-top:1.5px dashed var(--rule)}
+.pp-section h2::after{content:"";flex:1;border-top:1.5px solid var(--rule)}
 .pp-section h3{font:600 1.15rem/1.3 var(--serif);margin-bottom:6px}
 .pp-section p{color:var(--soft)}
 .pp-glance{display:grid;gap:0;border:1.5px solid var(--ink);border-radius:14px;background:var(--card);overflow:hidden;box-shadow:6px 6px 0 var(--ink)}
@@ -76,7 +76,7 @@ h1,h2,h3,p{margin:0}
 .pp-glance p{font-size:1.04rem}
 
 .pp-steps{counter-reset:st;display:grid;gap:0}
-.pp-steps li{counter-increment:st;position:relative;padding:14px 0 14px 58px;border-bottom:1.5px dashed var(--rule);color:var(--soft)}
+.pp-steps li{counter-increment:st;position:relative;padding:14px 0 14px 58px;border-bottom:1.5px solid var(--rule);color:var(--soft)}
 .pp-steps li:last-child{border-bottom:0}
 .pp-steps li::before{content:counter(st);position:absolute;left:0;top:11px;display:grid;place-items:center;width:38px;height:38px;border:1.5px solid var(--ink);border-radius:50%;background:var(--card);font:600 16px var(--serif);color:var(--ink)}
 
@@ -95,7 +95,7 @@ h1,h2,h3,p{margin:0}
 .pj-tags--lg{margin:6px 0 4px}
 .pj-tags--lg li{padding:5px 13px;font-size:13px}
 
-.pp-dev{border:1.5px dashed var(--ink);border-radius:14px;background:var(--card);overflow:hidden}
+.pp-dev{border:1.5px solid var(--ink);border-radius:14px;background:var(--card);overflow:hidden}
 .pp-dev summary{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:18px 22px;cursor:pointer;list-style:none;font:600 1.15rem var(--serif)}
 .pp-dev summary::-webkit-details-marker{display:none}
 .pp-dev summary::after{content:"+";font:400 1.6rem/1 var(--sans);color:var(--tomato);margin-left:auto;order:3}
@@ -112,7 +112,7 @@ h1,h2,h3,p{margin:0}
 .pp-nums span{display:block;margin-top:6px;color:var(--soft);font-size:14px;line-height:1.4}
 .pp-lede{margin:-6px 0 22px;color:var(--soft)}
 .pp-decisions{display:grid;gap:0;border:1.5px solid var(--ink);border-radius:14px;background:var(--card);overflow:hidden;box-shadow:6px 6px 0 var(--ink)}
-.pp-decisions li{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:8px 28px;padding:20px 24px;border-bottom:1.5px dashed var(--rule)}
+.pp-decisions li{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:8px 28px;padding:20px 24px;border-bottom:1.5px solid var(--rule)}
 .pp-decisions li:last-child{border-bottom:0}
 .pp-decisions b{font:600 1.05rem/1.35 var(--serif);color:var(--ink)}
 .pp-decisions span{color:var(--soft);font-size:15.5px;line-height:1.6}
@@ -121,7 +121,7 @@ h1,h2,h3,p{margin:0}
 .pp-diagram img{width:100%;height:auto;background:#fbf8f0}
 .pp-diagram figcaption{padding:12px 16px;border-top:1.5px solid var(--ink);background:var(--card);color:var(--soft);font:400 13px/1.5 var(--mono)}
 .pp-gaps{display:grid;grid-template-columns:1fr 1fr;gap:16px}
-.pp-gaps>div{padding:20px 22px;border:1.5px dashed var(--ink);border-radius:14px;background:var(--card)}
+.pp-gaps>div{padding:20px 22px;border:1.5px solid var(--ink);border-radius:14px;background:var(--card)}
 .pp-gaps h3{font:500 12.5px var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--tomato);margin-bottom:10px}
 .pp-gaps li{position:relative;padding-left:20px;color:var(--soft);font-size:15px;line-height:1.55;margin-bottom:8px}
 .pp-gaps li::before{content:"–";position:absolute;left:0;color:var(--faint)}

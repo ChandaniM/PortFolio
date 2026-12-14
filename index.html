@@ -36,12 +36,12 @@
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
 body{background:var(--paper);color:var(--ink);font:400 17px/1.65 var(--sans);-webkit-font-smoothing:antialiased;transition:background .3s,color .3s;
-  background-image:radial-gradient(var(--rule) 1px,transparent 1.2px);background-size:26px 26px;background-attachment:fixed}
+  }
 a{color:inherit;text-decoration:none}
 img{display:block;max-width:100%}
 ul,ol{list-style:none}
 ::selection{background:var(--tomato);color:#fff}
-:focus-visible{outline:2px dashed var(--tomato);outline-offset:4px}
+:focus-visible{outline:2px solid var(--tomato);outline-offset:4px}
 .wrap{width:min(100% - 40px,var(--w));margin-inline:auto}
 .mono{font:400 12.5px var(--mono);letter-spacing:.02em}
 .hl{background:linear-gradient(transparent 58%,var(--mark) 58% 92%,transparent 92%);padding:0 .08em;color:var(--ink)}
@@ -49,7 +49,7 @@ ul,ol{list-style:none}
 
 /* header */
 /* "tracing paper" header: the page shows faintly through, edge is perforated like a torn sheet */
-.top{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--paper) 62%,transparent);backdrop-filter:blur(14px) saturate(140%);-webkit-backdrop-filter:blur(14px) saturate(140%);border-bottom:2px dotted var(--ink)}
+.top{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--paper) 62%,transparent);backdrop-filter:blur(14px) saturate(140%);-webkit-backdrop-filter:blur(14px) saturate(140%);border-bottom:1.5px solid var(--ink)}
 .top .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
 .mono-logo{display:flex;align-items:center;gap:10px;font:600 17px var(--serif);letter-spacing:-.01em}
 .mono-logo i{display:grid;place-items:center;width:32px;height:32px;border:1.5px solid var(--ink);border-radius:9px;font:italic 600 16px var(--serif);background:var(--tomato);color:#fff;box-shadow:2px 2px 0 var(--ink);transform:rotate(-4deg)}
@@ -70,7 +70,7 @@ nav a:hover{color:var(--ink)}nav a:hover::after{transform:scaleX(1)}
 /* hero */
 .hero{padding:clamp(48px,8vw,96px) 0 clamp(48px,7vw,80px)}
 .hg{display:grid;grid-template-columns:1.5fr 1fr;gap:clamp(32px,6vw,72px);align-items:center}
-.tag{display:inline-flex;align-items:center;gap:9px;padding:6px 14px;border:1.5px dashed var(--ink);border-radius:999px;color:var(--soft);background:var(--card)}
+.tag{display:inline-flex;align-items:center;gap:9px;padding:6px 14px;border:1.5px solid var(--ink);border-radius:999px;color:var(--soft);background:var(--card)}
 .tag i{width:8px;height:8px;border-radius:50%;background:#2fa866}
 h1{font:600 clamp(2.5rem,6.2vw,4.7rem)/1.04 var(--serif);letter-spacing:-.025em;margin:26px 0 22px;font-variation-settings:"opsz" 144}
 h1 em{font-style:italic;font-weight:400;position:relative;white-space:nowrap}
@@ -85,7 +85,7 @@ h1 em svg path{stroke:var(--tomato);stroke-width:5;fill:none;stroke-linecap:roun
 .frame:hover{transform:rotate(0)}
 .frame img{width:100%;height:auto;aspect-ratio:5/6;object-fit:cover;object-position:center 8%;border:1.5px solid var(--ink);background:#fff}
 .frame figcaption{position:absolute;left:18px;right:18px;bottom:13px;display:flex;justify-content:space-between;color:var(--soft)}
-.tape{position:absolute;top:-14px;left:50%;width:92px;height:26px;transform:translateX(-50%) rotate(-4deg);background:color-mix(in srgb,var(--mark) 75%,transparent);border-left:2px dashed rgba(0,0,0,.12);border-right:2px dashed rgba(0,0,0,.12)}
+.tape{position:absolute;top:-14px;left:50%;width:92px;height:26px;transform:translateX(-50%) rotate(-4deg);background:color-mix(in srgb,var(--mark) 75%,transparent);}
 .arrow{position:absolute;right:-6px;bottom:-62px;width:120px;color:var(--tomato)}
 
 /* receipt */
@@ -93,13 +93,13 @@ h1 em svg path{stroke:var(--tomato);stroke-width:5;fill:none;stroke-linecap:roun
 .rc h2{font:600 clamp(1.7rem,3.4vw,2.4rem)/1.15 var(--serif);letter-spacing:-.02em}
 .rc h2 em{font-weight:400}
 .rc p{margin-top:14px;color:var(--soft);max-width:28em}
-.ticket{padding:22px 24px;background:var(--card);border:1.5px dashed var(--ink);border-radius:6px;position:relative}
+.ticket{padding:22px 24px;background:var(--card);border:1.5px solid var(--ink);border-radius:6px;position:relative}
 .ticket::before,.ticket::after{content:"";position:absolute;top:50%;width:18px;height:18px;border-radius:50%;background:var(--paper);border:1.5px solid var(--ink);transform:translateY(-50%)}
 .ticket::before{left:-10px;clip-path:inset(0 0 0 50%)}.ticket::after{right:-10px;clip-path:inset(0 50% 0 0)}
-.ticket .hd{display:flex;justify-content:space-between;padding-bottom:12px;border-bottom:1.5px dashed var(--rule);color:var(--faint)}
-.ln{display:flex;align-items:baseline;gap:8px;padding:12px 0;border-bottom:1.5px dashed var(--rule)}
+.ticket .hd{display:flex;justify-content:space-between;padding-bottom:12px;border-bottom:1.5px solid var(--rule);color:var(--faint)}
+.ln{display:flex;align-items:baseline;gap:8px;padding:12px 0;border-bottom:1.5px solid var(--rule)}
 .ln span{font-size:15px;color:var(--soft);max-width:15em;line-height:1.35}
-.ln hr{flex:1;border:0;border-bottom:2px dotted var(--faint);transform:translateY(-4px);opacity:.6;min-width:20px}
+.ln hr{flex:1;border:0;border-bottom:1px solid var(--rule);transform:translateY(-4px);min-width:20px}
 .ln b{font:600 clamp(1.6rem,3vw,2.1rem)/1 var(--serif);letter-spacing:-.02em;color:var(--ink)}
 .ln b.c{position:relative}
 .ln:last-child{border-bottom:0}
@@ -159,7 +159,7 @@ h2.t em{font-weight:400}
 .cg h2 em{font-weight:400;color:var(--tomato)}
 .cg .intro{margin-top:18px;color:var(--soft);max-width:26em}
 .cg .lk{justify-content:flex-start;margin-top:26px}
-.reply{margin-top:26px;padding:14px 16px;border:1.5px dashed var(--ink);border-radius:10px;color:var(--soft);font-size:14.5px;background:var(--card)}
+.reply{margin-top:26px;padding:14px 16px;border:1.5px solid var(--ink);border-radius:10px;color:var(--soft);font-size:14.5px;background:var(--card)}
 .reply b{color:var(--ink)}
 .cf{padding:clamp(22px,3vw,34px);border:1.5px solid var(--ink);border-radius:18px;background:var(--card);box-shadow:8px 8px 0 var(--ink);display:grid;gap:18px}
 .cf .two{display:grid;grid-template-columns:1fr 1fr;gap:16px}
@@ -175,7 +175,7 @@ h2.t em{font-weight:400}
 .pick label{margin:0;padding:8px 14px;border:1.5px solid var(--ink);border-radius:999px;background:var(--paper);font:500 14.5px var(--sans);cursor:pointer;transition:background .15s,transform .15s}
 .pick label:hover{transform:translateY(-1px)}
 .pick input:checked+label{background:var(--ink);color:var(--paper)}
-.pick input:focus-visible+label{outline:2px dashed var(--tomato);outline-offset:3px}
+.pick input:focus-visible+label{outline:2px solid var(--tomato);outline-offset:3px}
 .cf .proj{display:none;gap:16px;grid-template-columns:1fr 1fr}
 .cf .proj.show{display:grid}
 .cf .hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
@@ -209,7 +209,7 @@ h2.t em{font-weight:400}
 .cred{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,5vw,56px);margin-top:clamp(40px,6vw,64px);padding-top:clamp(32px,5vw,48px);border-top:1.5px solid var(--ink)}
 .cred h3{font:600 1.5rem/1.2 var(--serif);letter-spacing:-.02em;margin-bottom:14px}
 .cred ul{display:grid;gap:0}
-.cred li{padding:14px 0;border-bottom:1.5px dashed var(--rule)}
+.cred li{padding:14px 0;border-bottom:1.5px solid var(--rule)}
 .cred li:last-child{border-bottom:0}
 .cred b{display:block;font-weight:700;font-size:16px}
 .cred span{display:block;margin-top:2px;color:var(--soft);font-size:14.5px;line-height:1.5}
@@ -219,13 +219,13 @@ h2.t em{font-weight:400}
 .proc{margin-top:56px}
 .proc h3{font:600 1.35rem var(--serif);margin-bottom:22px}
 .proc ol{display:grid;grid-template-columns:repeat(5,1fr);gap:16px;counter-reset:s;position:relative}
-.proc ol::before{content:"";position:absolute;left:20px;right:20px;top:19px;border-top:2px dashed var(--ink);opacity:.45}
+.proc ol::before{content:"";position:absolute;left:20px;right:20px;top:19px;border-top:2px solid var(--ink);opacity:.45}
 .proc li{counter-increment:s;position:relative;font-size:14.5px;color:var(--soft);line-height:1.5}
 .proc li::before{content:counter(s);display:grid;place-items:center;width:40px;height:40px;margin-bottom:12px;border:1.5px solid var(--ink);border-radius:50%;background:var(--paper);font:600 16px var(--serif);color:var(--ink);position:relative}
 .proc li b{display:block;color:var(--ink);font-weight:700;font-size:15.5px;margin-bottom:2px}
 
 /* experience */
-.job{display:grid;grid-template-columns:190px 1fr;gap:30px;padding:34px 0;border-bottom:1.5px dashed var(--rule)}
+.job{display:grid;grid-template-columns:190px 1fr;gap:30px;padding:34px 0;border-bottom:1.5px solid var(--rule)}
 .job:first-child{padding-top:0}
 .yr{font:600 1.7rem/1.1 var(--serif);letter-spacing:-.02em}
 .yr small{display:block;margin-top:6px;font:400 12.5px var(--mono);color:var(--faint);letter-spacing:.02em}
@@ -242,7 +242,7 @@ h2.t em{font-weight:400}
 /* toolbox + about */
 .tb{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
 .tb h3{font:600 1.2rem var(--serif);margin-bottom:8px;display:flex;align-items:center;gap:10px}
-.tb h3::after{content:"";flex:1;border-top:1.5px dashed var(--rule)}
+.tb h3::after{content:"";flex:1;border-top:1.5px solid var(--rule)}
 .tb p{color:var(--soft);font-size:15.5px;line-height:1.8}
 .ab{display:grid;grid-template-columns:1.4fr 1fr;gap:clamp(28px,6vw,72px);align-items:start}
 .ab p{color:var(--soft);font-size:1.08rem;line-height:1.75;margin-bottom:18px}
@@ -342,7 +342,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
       <div class="ln" role="listitem"><span>Faster app after lifecycle fixes and lazy loading</span><hr/><b>40%</b></div>
       <div class="ln" role="listitem"><span>Client deployments as a certified M-Files engineer</span><hr/><b>20+</b></div>
       <div class="ln" role="listitem"><span>Users reached by multilingual broadcasts I built</span><hr/><b>500+</b></div>
-      <div class="ft mono"><span>THANK YOU, COME AGAIN</span><span>✂ - - - -</span></div>
+      <div class="ft mono"><span>THANK YOU, COME AGAIN</span></div>
     </div>
   </div>
 </div></div>
@@ -509,7 +509,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
     if(navigator.clipboard)navigator.clipboard.writeText('chandani.mourya.dev@gmail.com').then(f,f);else f()};
 
   // simple wireframe sketch for projects without a screenshot yet
-  var wire='<svg class="wire" viewBox="0 0 320 200" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="304" height="26" rx="4"/><circle cx="24" cy="21" r="5"/><path d="M200 21h28M240 21h28M278 21h22"/><rect x="8" y="46" width="190" height="86" rx="4"/><path d="M22 66h110M22 82h150M22 98h90"/><rect x="22" y="110" width="52" height="14" rx="7" stroke="#e4492b"/><rect x="210" y="46" width="102" height="86" rx="4" stroke-dasharray="5 5"/><path d="M222 100l22-24 18 16 14-10 24 22" stroke="#e4492b"/><rect x="8" y="144" width="96" height="48" rx="4"/><rect x="112" y="144" width="96" height="48" rx="4"/><rect x="216" y="144" width="96" height="48" rx="4"/></svg>';
+  var wire='<svg class="wire" viewBox="0 0 320 200" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="304" height="26" rx="4"/><circle cx="24" cy="21" r="5"/><path d="M200 21h28M240 21h28M278 21h22"/><rect x="8" y="46" width="190" height="86" rx="4"/><path d="M22 66h110M22 82h150M22 98h90"/><rect x="22" y="110" width="52" height="14" rx="7" stroke="#e4492b"/><rect x="210" y="46" width="102" height="86" rx="4"/><path d="M222 100l22-24 18 16 14-10 24 22" stroke="#e4492b"/><rect x="8" y="144" width="96" height="48" rx="4"/><rect x="112" y="144" width="96" height="48" rx="4"/><rect x="216" y="144" width="96" height="48" rx="4"/></svg>';
   var P=[
    {t:'Mourya Hospitality Catering',k:'Client · live',c:'client',h:'projects/mourya-hospitality-catering.html',img:'media/demos/catering.jpg',demo:1,live:1,p:'Live website for a Mumbai caterer: menus, photos and event booking.',s:'Angular · Sanity CMS · Express',u:'mourya-hospitality'},
    {t:'Medical Report Explainer',k:'My project',c:'mine',h:'projects/medical-report-explainer.html',img:'media/demos/medical-report-explainer.jpg',demo:1,p:'Explains lab reports in plain words, with trusted medical sources.',s:'AI · React · Node.js',u:'medical-report-explainer'},

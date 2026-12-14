@@ -17,12 +17,12 @@
 [data-theme="dark"]{--paper:#0c0b0a;--paper2:#181613;--ink:#f1ead9;--soft:#b9b4a8;--faint:#9b968a;--rule:rgba(241,234,217,.16);--tomato:#ff7a59;--mark:#6b5a12;--card:#151311;color-scheme:dark}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
-body{background:var(--paper);color:var(--ink);font:400 17px/1.7 var(--sans);-webkit-font-smoothing:antialiased;background-image:radial-gradient(var(--rule) 1px,transparent 1.2px);background-size:26px 26px;background-attachment:fixed;transition:background .3s,color .3s}
+body{background:var(--paper);color:var(--ink);font:400 17px/1.7 var(--sans);-webkit-font-smoothing:antialiased;;transition:background .3s,color .3s}
 a{color:inherit;text-decoration:none}ul{list-style:none}
 ::selection{background:var(--tomato);color:#fff}
-:focus-visible{outline:2px dashed var(--tomato);outline-offset:4px}
+:focus-visible{outline:2px solid var(--tomato);outline-offset:4px}
 .wrap{width:min(100% - 40px,900px);margin-inline:auto}
-.top{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--paper) 62%,transparent);backdrop-filter:blur(14px) saturate(140%);-webkit-backdrop-filter:blur(14px) saturate(140%);border-bottom:2px dotted var(--ink)}
+.top{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--paper) 62%,transparent);backdrop-filter:blur(14px) saturate(140%);-webkit-backdrop-filter:blur(14px) saturate(140%);border-bottom:1.5px solid var(--ink)}
 .top .wrap{display:flex;align-items:center;justify-content:space-between;height:60px;width:min(100% - 40px,1080px)}
 .logo{display:flex;align-items:center;gap:10px;font:600 17px var(--serif)}
 .logo i{display:grid;place-items:center;width:32px;height:32px;border:1.5px solid var(--ink);border-radius:9px;font:italic 600 16px var(--serif);background:var(--tomato);color:#fff;box-shadow:2px 2px 0 var(--ink);transform:rotate(-4deg)}
@@ -44,7 +44,7 @@ h1 em{font-weight:400}
 .post h2{font:600 1.5rem/1.25 var(--serif);margin:10px 0 6px;letter-spacing:-.015em}
 .post p{color:var(--soft)}
 .post .more{display:inline-block;margin-top:12px;font-weight:700}
-.empty{margin-top:24px;padding:clamp(28px,5vw,48px);border:1.5px dashed var(--ink);border-radius:16px;background:var(--card);text-align:center}
+.empty{margin-top:24px;padding:clamp(28px,5vw,48px);border:1.5px solid var(--ink);border-radius:16px;background:var(--card);text-align:center}
 .empty h2{font:600 1.8rem/1.2 var(--serif);letter-spacing:-.02em}
 .empty p{margin:10px auto 22px;max-width:28em;color:var(--soft)}
 .btns{display:flex;flex-wrap:wrap;gap:14px;justify-content:center}
