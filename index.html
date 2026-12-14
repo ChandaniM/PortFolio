@@ -64,9 +64,8 @@ h2{font:600 clamp(1.6rem,4.4vw,2.1rem)/1.15 var(--serif);letter-spacing:-.025em;
 .status{display:inline-flex;align-items:center;gap:8px;color:var(--soft)}
 .status i{width:8px;height:8px;border-radius:50%;background:#2fa866;box-shadow:0 0 0 3px rgba(47,168,102,.25);animation:ping 2.4s infinite}
 @keyframes ping{50%{box-shadow:0 0 0 6px rgba(47,168,102,0)}}
-.me{flex:none;width:92px;height:92px;border:1.5px solid var(--ink);border-radius:50%;overflow:hidden;box-shadow:3px 3px 0 var(--ink);background:var(--card);transition:transform .3s}
-.me:hover{transform:rotate(-4deg) scale(1.03)}
-.me img{width:100%;height:100%;object-fit:cover;object-position:center 12%}
+.photo{margin:20px 0 24px;border-radius:16px;overflow:hidden;background:var(--paper2)}
+.photo img{width:100%;height:auto;aspect-ratio:2/1;object-fit:cover;object-position:center 14%}
 h1{font:600 clamp(2rem,6.4vw,3rem)/1.08 var(--serif);letter-spacing:-.03em;margin:18px 0 18px;font-variation-settings:"opsz" 144}
 h1 em{font-style:italic;font-weight:400;position:relative;white-space:nowrap}
 h1 em svg{position:absolute;left:-2%;bottom:-.2em;width:104%;height:.3em;overflow:visible}
@@ -209,7 +208,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;
 @media (max-width:560px){
   .grid,.svc,.trust,.cf .two,.proj{grid-template-columns:1fr}
   .grid{grid-auto-rows:auto}
-  .me{width:72px;height:72px}
+  .photo img{aspect-ratio:4/3}
   .links a:nth-child(1){display:none}
   .co{grid-template-columns:44px 1fr}.co .when{grid-column:2;text-align:left;margin-top:2px}.logo{width:44px;height:44px}
   .roles{margin-left:20px;padding-left:26px}.role::before{left:-33px}
@@ -219,7 +218,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;
 @media print{
   :root{--paper:#fff;--ink:#000;--soft:#222;--faint:#444;--row:#f2f2f2;--card:#fff;--tomato:#000}
   body{font-size:10.5pt;background:#fff}
-  .dock,.toast,.links,.tabs,#contact,.band,.skip,.acts,.me,.status i{display:none!important}
+  .dock,.toast,.links,.tabs,#contact,.band,.skip,.acts,.photo,.status i{display:none!important}
   .wrap{width:100%}main{padding:0}
   section{margin-top:18px;break-inside:auto}
   .card,.role,.rowx,.co{break-inside:avoid;box-shadow:none!important}
@@ -243,7 +242,6 @@ footer .wrap{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;
   <header class="rv">
     <div class="top">
       <div class="status mono"><i></i>Mumbai · <span id="clock"></span> · open for work</div>
-      <div class="me"><img src="illustration/profile-hero.jpg" alt="Portrait of Chandani Mourya" width="92" height="92" fetchpriority="high" /></div>
     </div>
     <h1>I build fast, reliable web apps for companies and <em>small businesses.<svg viewBox="0 0 400 20" preserveAspectRatio="none" aria-hidden="true"><path d="M3 12 C 60 2, 110 18, 175 9 S 300 4, 397 11"/></svg></em></h1>
     <div class="intro">
@@ -259,6 +257,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;
   <section id="story" class="rv story">
     <span class="eyebrow">My story</span>
     <h2>It started with sketching</h2>
+    <figure class="photo"><img src="illustration/profile-story.jpg" alt="Portrait of Chandani Mourya" width="1206" height="1320" loading="lazy" /></figure>
     <p>I always loved sketching, and I think that's what pulled me into frontend: <b>taking an idea from my head and making it real on screen.</b> I work in Angular, React and Svelte, and I care about responsive design, performance, testing and a smooth experience.</p>
     <p>Then I got curious about what happens <b>after a click</b>. So I learned Node.js and Express, SQL and NoSQL databases, and DevOps. How does an app reach its users? What happens when traffic spikes or a server goes down? I like understanding the whole journey.</p>
     <p>As a freelancer I start with your idea, find out what you really need, show a demo, then build it with you step by step. Good software is as much <b>listening and clear communication</b> as code.</p>
