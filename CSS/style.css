@@ -1371,12 +1371,28 @@ footer .wrap {
   border: 1px solid var(--rule)
 }
 
-.co-detail {
-  padding: 12px 4px 0
+.pts {
+  margin-top: 8px;
+  display: grid;
+  gap: 9px
 }
 
-.co-detail p {
+.pts li {
+  position: relative;
+  padding-left: 18px;
   color: var(--soft);
   font-size: 14.5px;
   line-height: 1.6
+}
+
+.pts li::before {
+  content: "";
+  position: absolute;
+  left: 2px;
+  top: .62em;
+  width: 7px;
+  height: 7px;
+  border: 1.5px solid var(--tomato);
+  border-radius: 2px;
+  transform: rotate(45deg)
 }
