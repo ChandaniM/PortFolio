@@ -168,6 +168,7 @@ details.more li b{color:var(--ink);font-weight:700}
 /* contact form */
 .cf{display:grid;gap:16px;padding:22px;border:1.5px solid var(--ink);border-radius:16px;background:var(--card);box-shadow:5px 5px 0 var(--ink)}
 .cf .two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.cf .wide{grid-column:1/-1}
 .cf label,.cf legend{display:block;margin-bottom:5px;font:700 13.5px var(--sans)}
 .cf label small{font-weight:400;color:var(--faint)}
 .cf input,.cf select,.cf textarea{width:100%;padding:11px 13px;border:1.5px solid var(--ink);border-radius:10px;background:var(--paper);color:var(--ink);font:400 16px var(--sans)}
@@ -363,6 +364,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;
       <div class="two">
         <div id="f-name"><label for="name">Your name</label><input id="name" autocomplete="name" placeholder="Priya Sharma" required /><div class="err-t">Please tell me your name.</div></div>
         <div id="f-email"><label for="email">Email</label><input id="email" type="email" autocomplete="email" placeholder="you@company.com" required /><div class="err-t">Please enter a valid email.</div></div>
+        <div id="f-phone" class="wide"><label for="phone">Phone or WhatsApp <small>(optional)</small></label><input id="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="+91 98765 43210" /><div class="err-t">Please enter a valid phone number, or leave it empty.</div></div>
       </div>
       <fieldset><legend>I’m reaching out about</legend>
         <div class="pick" id="intent">
@@ -437,8 +439,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;
   $$('#intent input').forEach(function(r){r.onchange=function(){$('#projfields').classList.toggle('show',r.value==='Freelance Project'&&r.checked)}});
   form.addEventListener('submit',function(e){
     e.preventDefault();fm.className='msg';
-    var v={name:$('#name').value.trim(),email:$('#email').value.trim(),message:$('#message').value.trim(),intent:($('#intent input:checked')||{}).value||'Other',budget:$('#budget').value,timeline:$('#timeline').value};
-    var bad={'f-name':!v.name,'f-email':!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v.email),'f-msg':v.message.length<5};
+    var v={name:$('#name').value.trim(),email:$('#email').value.trim(),phone:$('#phone').value.trim(),message:$('#message').value.trim(),intent:($('#intent input:checked')||{}).value||'Other',budget:$('#budget').value,timeline:$('#timeline').value};
+    var bad={'f-name':!v.name,'f-email':!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v.email),'f-phone':!!v.phone&&(/[^0-9+\s().-]/.test(v.phone)||v.phone.replace(/\D/g,'').length<7||v.phone.replace(/\D/g,'').length>15),'f-msg':v.message.length<5};
     var any=false;Object.keys(bad).forEach(function(id){$('#'+id).classList.toggle('bad',bad[id]);if(bad[id])any=true});
     if(any){var first=$('.bad input, .bad textarea');if(first)first.focus();return}
     if($('#company').value){form.reset();showMsg('Thanks! Your message was sent.',true);return}
@@ -446,9 +448,9 @@ footer .wrap{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;
     var btn=$('#send');btn.disabled=true;btn.firstChild.textContent='Sending… ';
     var proj=v.intent==='Freelance Project';
     var subject='New inquiry - '+v.intent+' from '+v.name;
-    var body='New inquiry from your portfolio\n\nName: '+v.name+'\nEmail: '+v.email+'\nAbout: '+v.intent+(proj?'\nBudget: '+(v.budget||'Not specified')+'\nTimeline: '+(v.timeline||'Not specified'):'')+'\n\nMessage:\n'+v.message;
+    var body='New inquiry from your portfolio\n\nName: '+v.name+'\nEmail: '+v.email+'\nPhone: '+(v.phone||'Not provided')+'\nAbout: '+v.intent+(proj?'\nBudget: '+(v.budget||'Not specified')+'\nTimeline: '+(v.timeline||'Not specified'):'')+'\n\nMessage:\n'+v.message;
     emailjs.init({publicKey:EJ.key});
-    emailjs.send(EJ.service,EJ.tpl,{subject:subject,title:subject,message:body,from_name:v.name,reply_to:v.email,user_email:v.email,phone:'Not Provided',intent:v.intent,budget:proj?(v.budget||'Not specified'):'Not specified',timeline:proj?(v.timeline||'Not specified'):'Not specified'},{publicKey:EJ.key})
+    emailjs.send(EJ.service,EJ.tpl,{subject:subject,title:subject,message:body,from_name:v.name,reply_to:v.email,user_email:v.email,phone:v.phone||'Not Provided',intent:v.intent,budget:proj?(v.budget||'Not specified'):'Not specified',timeline:proj?(v.timeline||'Not specified'):'Not specified'},{publicKey:EJ.key})
       .then(function(){showMsg("Thanks "+v.name.split(' ')[0]+"! Your message is on its way. I'll reply soon.",true);form.reset();$('#projfields').classList.add('show')},
             function(){showMsg('Sorry, that did not send. Please try again, or email me directly.',false)})
       .then(function(){btn.disabled=false;btn.firstChild.textContent='Send message '});
