@@ -4,14 +4,14 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Chandani Mourya | Software Engineer &amp; Frontend Developer</title>
-<meta name="description" content="Chandani Mourya is a Mumbai-based software engineer with 4+ years of experience in Angular, React and Node.js: enterprise applications, performance and full-stack projects. Available for full-time roles and freelance projects." />
+<meta name="description" content="Software engineer in Mumbai with 4+ years of Angular, React and Node.js. Open to full-time roles and freelance web projects." />
 <meta name="robots" content="index, follow" />
 <meta name="theme-color" content="#f3f1ed" />
 <link rel="canonical" href="https://chandanimourya.netlify.app/" />
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://chandanimourya.netlify.app/" />
 <meta property="og:title" content="Chandani Mourya | Software Engineer &amp; Frontend Developer" />
-<meta property="og:description" content="Software engineer with 4+ years of Angular &amp; React experience. I build fast, reliable web apps for companies and small businesses." />
+<meta property="og:description" content="Software engineer in Mumbai with 4+ years of Angular, React and Node.js. Open to full-time roles and freelance web projects." />
 <meta property="og:image" content="https://chandanimourya.netlify.app/illustration/profile-hero.jpg" />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="keywords" content="Chandani Mourya, software engineer, frontend developer, Angular developer, React developer, freelance web developer, website developer Mumbai, e-commerce website" />
@@ -152,6 +152,12 @@ details.more li b{color:var(--ink);font-weight:700}
 .tags{display:flex;flex-wrap:wrap;gap:5px;margin-bottom:12px}
 .tags li{padding:2px 8px;border-radius:6px;background:var(--row);color:var(--soft);font:500 11.5px var(--sans);border:1px solid var(--rule)}
 .acts{display:flex;gap:7px;flex-wrap:wrap}
+.paths{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.path{display:flex;flex-direction:column;padding:20px 22px 18px;border:1px solid var(--rule);border-radius:14px;background:var(--row)}
+.path h3{font:600 1.2rem/1.3 var(--serif);letter-spacing:-.01em;margin-bottom:8px}
+.path p{color:var(--soft);font-size:15.5px;line-height:1.65}
+.plinks{display:flex;flex-wrap:wrap;gap:6px 20px;margin-top:auto;padding-top:16px;font-size:15px}
+@media (max-width:700px){.paths{grid-template-columns:1fr}}
 
 /* work with me */
 .svc{display:grid;grid-template-columns:1fr 1fr;gap:10px}
@@ -218,7 +224,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;
 }
 /* touch screens: every tappable control is at least 44px, and the dock shows its labels */
 @media (pointer:coarse){
-  .tabs button,.sm,.copy,.links a{min-height:44px;display:inline-flex;align-items:center}
+  .tabs button,.sm,.copy,.links a,.plinks a,details.more summary,.rowx .ul,.alt-mail .ul{min-height:44px;display:inline-flex;align-items:center}
   .copy{padding:0 18px}
   .dock a,.dock button{width:44px;height:44px}
   .tabs{gap:4px}
@@ -250,7 +256,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;
 <main id="main"><div class="wrap" id="top">
   <header class="rv">
     <div class="top">
-      <div class="status">Open for work. Mumbai, <span id="clock"></span>.</div>
+      <div class="status">Open to full-time roles and freelance projects. Mumbai, <span id="clock"></span>.</div>
     </div>
     <h1>I build fast web apps <span class="scrib">for businesses.<svg viewBox="0 0 400 20" preserveAspectRatio="none" aria-hidden="true"><path d="M3 12 C 60 2, 110 18, 175 9 S 300 4, 397 11"/></svg></span></h1>
     <div class="intro">
@@ -261,6 +267,22 @@ footer .wrap{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;
       <a class="btn alt" href="https://drive.google.com/file/d/17G0ePOmaJe_RM-k91b8urmJSq9ywe5pi/view?usp=sharing" target="_blank" rel="noopener noreferrer">View resume ↗</a>
     </div>
   </header>
+
+  <section id="help" class="rv">
+    <h2>Two ways I can help</h2>
+    <div class="paths">
+      <article class="path">
+        <h3>If you’re hiring</h3>
+        <p>For 4+ years I’ve worked at Flair Labs, a company that builds software for business clients. I’ve owned whole modules from design to deployment, led a frontend team and delivered 20+ client deployments. That suits a product team that keeps improving one app, and a services team that ships projects for many clients.</p>
+        <div class="plinks"><a class="ul" href="#experience">See my experience</a><a class="ul" href="https://drive.google.com/file/d/17G0ePOmaJe_RM-k91b8urmJSq9ywe5pi/view?usp=sharing" target="_blank" rel="noopener noreferrer">View resume ↗</a></div>
+      </article>
+      <article class="path">
+        <h3>If you need something built</h3>
+        <p>I build websites, online stores and web apps for small businesses and teams. You get a written quote and a working demo before I build, regular updates while I do, and you keep the code, domain and hosting.</p>
+        <div class="plinks"><a class="ul" href="#work">See client work</a><a class="ul" href="#contact">Get a free quote</a></div>
+      </article>
+    </div>
+  </section>
 
   <section id="story" class="rv story">
     
@@ -274,19 +296,19 @@ footer .wrap{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;
   <section id="experience" class="rv">
     
     <h2>Where I’ve worked</h2>
-    <p class="sub">From intern to engineer at the same company, plus a first internship before that.</p>
+    <p class="sub">Flair Labs builds software for business clients. I started there as an intern and now build the screens people use, plus some of the logic behind them. Before that I did a first internship at Cloud Counselage.</p>
     <div class="co"><div class="logo"><img src="Images/Flairlabs_company_logo.png" alt="" width="48" height="48" /></div><div><b>Flair Labs</b><div class="sm-t">Mumbai, full-time</div></div><span class="when mono">Aug 2022 to Present</span></div>
     <ol class="roles">
       <li class="role now">
         <h3>Software Engineer <span>May 2024 to Present</span></h3>
-        <p>Led a frontend team, improved performance by 40%, and delivered 20+ M-Files client deployments as a Certified M-Files Solution Engineer and Developer.</p>
+        <p>Led a frontend team, improved performance by 40%, and delivered 20+ client deployments of M-Files, a document-management platform, as a Certified M-Files Solution Engineer and Developer.</p>
         <details class="more"><summary>More highlights</summary>
           <ul>
             <li>Built Angular apps from scratch with reusable components, RxJS services and dynamic forms. <b>Improved performance by 40%</b> by fixing subscription and lifecycle issues and adding lazy loading.</li>
             <li>Led a frontend team while owning modules end to end, from technical design to testing and deployment.</li>
-            <li>Built a React and TypeScript <b>Reports module</b> with micro-frontends, configurable report generation, and a dashboard with 10+ widget types and 5+ chart formats.</li>
-            <li>Designed multi-tenant frontend and API data isolation, plus multilingual announcements broadcast to <b>500+ users</b> with real-time SMS notifications.</li>
-            <li>Built an RFQ module in Python, XML and PostgreSQL with AWS S3 file processing, webhooks and business-rule calculations.</li>
+            <li>Built a React and TypeScript <b>Reports module</b> with micro-frontends (the screen is split into parts that can be built and released separately), configurable report generation, and a dashboard with 10+ widget types and 5+ chart formats.</li>
+            <li>Designed multi-tenant frontend and API data isolation (one app serves many companies, and each company’s data stays separate), plus multilingual announcements broadcast to <b>500+ users</b> with real-time SMS notifications.</li>
+            <li>Built an RFQ (request for quote) module in Python, XML and PostgreSQL with AWS S3 file processing, webhooks and business-rule calculations.</li>
             <li>Built a debounced search with autocomplete and keyword highlighting, and publication navigation with Git-diff-style version comparison.</li>
             <li>Developed M-Files VAF applications with multi-step workflows and an internal CRM, integrating Outlook, SharePoint, AWS S3, DocuSign and Microsoft Teams.</li>
           </ul>
