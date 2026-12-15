@@ -1353,3 +1353,46 @@ footer .wrap {
     text-decoration: none
   }
 }
+
+/* tech used per role */
+.stack {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  margin-top: 10px
+}
+
+.stack li {
+  padding: 2px 8px;
+  border-radius: 6px;
+  background: var(--row);
+  color: var(--soft);
+  font: 500 11.5px var(--sans);
+  border: 1px solid var(--rule)
+}
+
+.pts {
+  margin-top: 8px;
+  display: grid;
+  gap: 9px
+}
+
+.pts li {
+  position: relative;
+  padding-left: 18px;
+  color: var(--soft);
+  font-size: 14.5px;
+  line-height: 1.6
+}
+
+.pts li::before {
+  content: "";
+  position: absolute;
+  left: 2px;
+  top: .62em;
+  width: 7px;
+  height: 7px;
+  border: 1.5px solid var(--tomato);
+  border-radius: 2px;
+  transform: rotate(45deg)
+}
