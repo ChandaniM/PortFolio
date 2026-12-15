@@ -152,13 +152,7 @@ details.more li b{color:var(--ink);font-weight:700}
 .tags{display:flex;flex-wrap:wrap;gap:5px;margin-bottom:12px}
 .tags li{padding:2px 8px;border-radius:6px;background:var(--row);color:var(--soft);font:500 11.5px var(--sans);border:1px solid var(--rule)}
 .acts{display:flex;gap:7px;flex-wrap:wrap}
-.paths{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
-.path{display:flex;flex-direction:column;padding:20px 22px 18px;border:1px solid var(--rule);border-radius:14px;background:var(--row)}
-.path h3{font:600 1.2rem/1.3 var(--serif);letter-spacing:-.01em;margin-bottom:8px}
-.path p{color:var(--soft);font-size:15.5px;line-height:1.65}
-.plinks{display:flex;flex-wrap:wrap;gap:6px 20px;margin-top:auto;padding-top:16px;font-size:15px}
-@media (max-width:700px){.paths{grid-template-columns:1fr}}
-
+@media (max-width:700px){
 /* work with me */
 .svc{display:grid;grid-template-columns:1fr 1fr;gap:10px}
 .svc li{padding:14px 16px;border-radius:12px;background:var(--row);font-size:14.5px;color:var(--soft);line-height:1.5}
@@ -224,7 +218,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;
 }
 /* touch screens: every tappable control is at least 44px, and the dock shows its labels */
 @media (pointer:coarse){
-  .tabs button,.sm,.copy,.links a,.plinks a,details.more summary,.rowx .ul,.alt-mail .ul{min-height:44px;display:inline-flex;align-items:center}
+  .tabs button,.sm,.copy,.links a,details.more summary,.rowx .ul,.alt-mail .ul{min-height:44px;display:inline-flex;align-items:center}
   .copy{padding:0 18px}
   .dock a,.dock button{width:44px;height:44px}
   .tabs{gap:4px}
@@ -260,7 +254,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;
     </div>
     <h1>I build fast web apps <span class="scrib">for businesses.<svg viewBox="0 0 400 20" preserveAspectRatio="none" aria-hidden="true"><path d="M3 12 C 60 2, 110 18, 175 9 S 300 4, 397 11"/></svg></span></h1>
     <div class="intro">
-      <p>Chandani Mourya, software engineer, 4+ years of Angular, React and Node.js.</p>
+      <p>I’m Chandani Mourya, a software engineer in Mumbai with 4+ years of Angular, React and Node.js. I build the websites and web apps that businesses run on: at Flair Labs for enterprise clients, and directly for small businesses as a freelancer.</p>
     </div>
     <div class="cta">
       <a class="btn" href="#contact">Start a project</a>
@@ -268,29 +262,13 @@ footer .wrap{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;
     </div>
   </header>
 
-  <section id="help" class="rv">
-    <h2>Two ways I can help</h2>
-    <div class="paths">
-      <article class="path">
-        <h3>If you’re hiring</h3>
-        <p>For 4+ years I’ve worked at Flair Labs, a company that builds software for business clients. I’ve owned whole modules from design to deployment, led a frontend team and delivered 20+ client deployments. That suits a product team that keeps improving one app, and a services team that ships projects for many clients.</p>
-        <div class="plinks"><a class="ul" href="#experience">See my experience</a><a class="ul" href="https://drive.google.com/file/d/17G0ePOmaJe_RM-k91b8urmJSq9ywe5pi/view?usp=sharing" target="_blank" rel="noopener noreferrer">View resume ↗</a></div>
-      </article>
-      <article class="path">
-        <h3>If you need something built</h3>
-        <p>I build websites, online stores and web apps for small businesses and teams. You get a written quote and a working demo before I build, regular updates while I do, and you keep the code, domain and hosting.</p>
-        <div class="plinks"><a class="ul" href="#work">See client work</a><a class="ul" href="#contact">Get a free quote</a></div>
-      </article>
-    </div>
-  </section>
-
   <section id="story" class="rv story">
     
     <h2>It started with sketching</h2>
     <figure class="photo"><img src="illustration/profile-story.jpg" alt="Portrait of Chandani Mourya" width="1206" height="1320" loading="lazy" /></figure>
     <p>I always loved sketching, and I think that’s what pulled me into frontend: <b>taking an idea from my head and making it real on screen.</b> I work in Angular, React and Svelte, and I care about responsive design, performance, testing and a smooth experience.</p>
     <p>Then I got curious about what happens <b>after a click</b>. So I learned Node.js and Express, SQL and NoSQL databases, and DevOps. How does an app reach its users? What happens when traffic spikes or a server goes down? I like understanding the whole journey.</p>
-    <p>As a freelancer I start with your idea, find out what you really need, show a demo, then build it with you step by step. Good software is as much <b>listening and clear communication</b> as code.</p>
+    <p>Whether you are hiring me onto a team or asking me to build your website, I work the same way. I find out what you really need, explain things in plain words, show something working early and keep you updated. At Flair Labs that has meant owning modules and delivering to enterprise clients. For a small business it means a written quote, a demo first, and you keep the code, domain and hosting. Good software is as much <b>listening and clear communication</b> as code.</p>
   </section>
 
   <section id="experience" class="rv">
