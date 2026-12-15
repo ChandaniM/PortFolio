@@ -1353,3 +1353,30 @@ footer .wrap {
     text-decoration: none
   }
 }
+
+/* tech used per role */
+.stack {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  margin-top: 10px
+}
+
+.stack li {
+  padding: 2px 8px;
+  border-radius: 6px;
+  background: var(--row);
+  color: var(--soft);
+  font: 500 11.5px var(--sans);
+  border: 1px solid var(--rule)
+}
+
+.co-detail {
+  padding: 12px 4px 0
+}
+
+.co-detail p {
+  color: var(--soft);
+  font-size: 14.5px;
+  line-height: 1.6
+}
