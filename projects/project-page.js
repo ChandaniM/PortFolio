@@ -1,4 +1,4 @@
-// Project pages: theme toggle (shared with the homepage through localStorage "pf-theme"),
+// Project pages: theme toggle (shared with the homepage through localStorage "theme-v3"),
 // the footer year, and the demo video. The video plays muted on its own unless the visitor
 // asked for reduced motion; it always has controls.
 (function () {
@@ -14,7 +14,7 @@
     const next = root.getAttribute("data-theme") === "dark" ? "light" : "dark";
     root.setAttribute("data-theme", next);
     try {
-      localStorage.setItem("pf-theme", next);
+      localStorage.setItem("theme-v3", next);
     } catch (e) {}
     label();
   });
